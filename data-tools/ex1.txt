@@ -1,0 +1,45 @@
+be|t|h|The kitchen was a mess after the party.|После вечеринки на кухне был беспорядок.|m|She has been ill since Monday.|Она болеет с понедельника.
+have|w|f|We had pizza for dinner.|На ужин у нас была пицца.|r|We have had a lot of fun together.|Мы с вами отлично повеселились.
+do|w|h|I did the washing up after dinner.|После ужина я помыл посуду.|p|Have you ever done yoga?|Ты когда-нибудь занимался йогой?
+say|t|r|He said sorry and left.|Он извинился и ушёл.|w|It is said that the company will close.|Говорят, что компания закроется.
+go|t|p|We went to the cinema on Friday.|В пятницу мы ходили в кино.|w|My colleague has gone home already.|Мой коллега уже ушёл домой.
+get|g|m|I got a cold last week.|На прошлой неделе я простудился.|t|We have got lost again.|Мы опять заблудились.
+make|w|f|She made a delicious soup.|Она сварила вкусный суп.|s|This table is made of oak.|Этот стол сделан из дуба.
+know|r|l|I knew the answer but forgot it.|Я знал ответ, но забыл его.|c|The city is known for its bridges.|Город известен своими мостами.
+think|w|t|We thought the hotel was closer.|Мы думали, что отель ближе.|h|Have you thought about moving?|Ты думал о переезде?
+take|t|m|I took a painkiller.|Я принял обезболивающее.|c|All the seats are taken.|Все места заняты.
+see|h|p|We saw a great film last night.|Вчера вечером мы посмотрели отличный фильм.|t|I have never seen the ocean.|Я никогда не видел океан.
+come|h|r|My parents came to visit us.|Ко мне в гости приехали родители.|s|Your order has come.|Твой заказ пришёл.
+find|t|h|We found a nice flat near the park.|Мы нашли хорошую квартиру рядом с парком.|w|The mistake was found in the report.|Ошибку нашли в отчёте.
+give|w|r|He gave me flowers.|Он подарил мне цветы.|l|We were given a lot of homework.|Нам задали много домашней работы.
+tell|w|r|She told me a funny story.|Она рассказала мне смешную историю.|t|We were told to wait at the gate.|Нам сказали ждать у выхода на посадку.
+become|w|c|The street became very busy.|Улица стала очень оживлённой.|r|He has become a good friend.|Он стал хорошим другом.
+leave|w|t|Our train left at seven.|Наш поезд ушёл в семь.|f|Nothing was left in the fridge.|В холодильнике ничего не осталось.
+feel|t|r|I felt nervous before the date.|Перед свиданием я нервничал.|m|I have felt much better since I started running.|С тех пор как начал бегать, я чувствую себя гораздо лучше.
+put|w|h|I put the kettle on.|Я поставил чайник.|s|The prices have been put up again.|Цены снова подняли.
+bring|w|t|We brought some souvenirs from Italy.|Мы привезли сувениры из Италии.|f|Have you brought the wine?|Ты принёс вино?
+begin|w|n|It began to rain.|Начался дождь.|l|The course has already begun.|Курс уже начался.
+keep|s|r|She kept her promise.|Она сдержала обещание.|h|The keys are kept in the drawer.|Ключи хранятся в ящике.
+hold|w|r|He held my hand.|Он держал меня за руку.|t|The flight was held for an hour.|Рейс задержали на час.
+write|w|l|I wrote an essay in English.|Я написал эссе на английском.|c|The sign is written in three languages.|Табличка написана на трёх языках.
+stand|c|p|We stood at the top of the mountain.|Мы стояли на вершине горы.|w|He has stood by me in difficult times.|Он поддерживал меня в трудные времена.
+hear|w|h|I heard a strange noise at night.|Ночью я услышал странный шум.|r|I haven't heard from her for months.|Я месяцами ничего о ней не слышал.
+let|w|h|We let the kids stay up late.|Мы разрешили детям лечь попозже.|h|The flat has been let to students.|Квартиру сдали студентам.
+mean|r|w|The delay meant we missed the meeting.|Из-за задержки мы пропустили совещание.|l|This book was meant for beginners.|Эта книга предназначалась для начинающих.
+set|h|w|We set a deadline for Friday.|Мы назначили крайний срок на пятницу.|c|The film is set in Moscow.|Действие фильма происходит в Москве.
+meet|w|t|We met our guide at the airport.|Мы встретились с гидом в аэропорту.|r|Have you met my wife?|Ты знаком с моей женой?
+run|w|p|I ran five kilometres this morning.|Утром я пробежал пять километров.|s|We have run out of milk.|У нас закончилось молоко.
+pay|d|f|Who paid for lunch?|Кто заплатил за обед?|w|I haven't been paid this month.|Мне ещё не заплатили за этот месяц.
+sit|h|w|I sat next to the new manager.|Я сидел рядом с новым менеджером.|t|Have you ever sat in business class?|Ты когда-нибудь летал бизнес-классом?
+speak|w|t|The guide spoke very fast.|Гид говорил очень быстро.|l|English is spoken all over the world.|На английском говорят по всему миру.
+lie|t|m|I lay in bed with a fever.|Я лежал в постели с температурой.|h|The book has lain on the shelf for years.|Книга годами лежала на полке.
+lead|w|t|The path led to the lake.|Тропинка вела к озеру.|c|The tour was led by a local historian.|Экскурсию вёл местный историк.
+read|w|l|I read the news on the train.|Я читал новости в поезде.|h|Have you read this book?|Ты читал эту книгу?
+grow|w|h|My grandmother grew tomatoes.|Бабушка выращивала помидоры.|r|The children have grown so much!|Как выросли дети!
+lose|d|p|Our team lost the match.|Наша команда проиграла матч.|m|I have lost three kilos.|Я похудел на три килограмма.
+fall|d|n|The temperature fell below zero.|Температура опустилась ниже нуля.|r|They have fallen in love.|Они влюбились.
+send|w|r|I sent her a birthday card.|Я отправил ей открытку на день рождения.|s|Your parcel has been sent.|Ваша посылка отправлена.
+build|w|c|They built a bridge across the river.|Через реку построили мост.|h|Our house was built in 1970.|Наш дом построен в 1970 году.
+understand|l|w|I understood the instructions.|Я понял инструкцию.|l|Have you understood the rule?|Ты понял правило?
+draw|h|d|I drew some money from the cashpoint.|Я снял деньги в банкомате.|r|My son has drawn a picture for you.|Мой сын нарисовал для тебя картинку.
+break|h|m|He broke his leg skiing.|Он сломал ногу, катаясь на лыжах.|g|The printer is broken again.|Принтер опять сломался.

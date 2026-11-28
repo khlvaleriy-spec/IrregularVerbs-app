@@ -1,0 +1,43 @@
+weep|r|c|The crowd wept at the funeral.|На похоронах люди плакали.|r|She has wept over that letter many times.|Она не раз плакала над этим письмом.
+bleed|m|p|His nose bled after the match.|После матча у него пошла кровь из носа.|m|The cut has bled through the bandage.|Порез кровоточил сквозь повязку.
+kneel|h|r|He knelt and proposed to her.|Он встал на колено и сделал ей предложение.|h|I have knelt on the floor all day laying tiles.|Я весь день стоял на коленях, укладывая плитку.
+flee|n|t|We fled the rain into a café.|Мы спрятались от дождя в кафе.|c|Thousands have fled the war.|Тысячи людей бежали от войны.
+lay|h|w|She laid the papers on the desk.|Она разложила бумаги на столе.|h|The new carpet has been laid.|Новый ковёр уже постелили.
+strike|t|n|Lightning struck the old tree.|Молния ударила в старое дерево.|w|A deal was struck after long talks.|После долгих переговоров заключили сделку.
+shine|n|h|Her eyes shone with joy.|Её глаза сияли от радости.|n|The sun has shone all day.|Солнце светило весь день.
+slide|n|d|The price slid to a new low.|Цена опустилась до нового минимума.|p|The kids have slid down the hill all afternoon.|Дети весь день катались с горки.
+swing|h|p|The children swung in the park.|Дети качались на качелях в парке.|r|Her mood has swung again.|У неё опять переменилось настроение.
+sting|p|r|His words stung me.|Его слова меня задели.|t|I have been stung by a jellyfish.|Меня ужалила медуза.
+mislead|s|w|The map misled us.|Карта сбила нас с толку.|r|I was misled by his friendly smile.|Меня обманула его дружелюбная улыбка.
+misunderstand|w|r|She misunderstood my joke.|Она не поняла моей шутки.|l|The question was misunderstood by most students.|Большинство студентов неправильно поняли вопрос.
+dream|h|l|I dreamt of becoming a pilot.|Я мечтал стать пилотом.|t|I have always dreamt of seeing Japan.|Я всегда мечтал увидеть Японию.
+learn|w|t|We learnt a few words of Greek.|Мы выучили несколько слов по-гречески.|l|I have learnt how to cook rice properly.|Я научился правильно варить рис.
+burn|f|t|I burnt my shoulders on the beach.|Я обгорел на пляже.|c|The old factory was burnt down.|Старая фабрика сгорела дотла.
+smell|f|h|The flat smelt of fresh paint.|В квартире пахло свежей краской.|f|I have never smelt such strong coffee.|Я никогда не чувствовал такого крепкого запаха кофе.
+spell|l|w|He spelt the address wrong.|Он неправильно написал адрес.|l|The word is spelt differently in America.|В Америке это слово пишется иначе.
+spill|g|f|The waiter spilt soup on my shirt.|Официант пролил суп мне на рубашку.|h|Juice has been spilt all over the carpet.|Весь ковёр залит соком.
+spoil|t|r|They spoilt their grandchildren.|Они баловали внуков.|f|The milk has spoilt.|Молоко прокисло.
+overcome|m|w|We overcame many problems at the start.|В начале мы преодолели много проблем.|t|He was overcome by emotion.|Его переполняли чувства.
+beat|w|p|My sister beat me at chess.|Сестра обыграла меня в шахматы.|f|Add the eggs, beaten with sugar.|Добавьте яйца, взбитые с сахаром.
+hide|h|r|She hid the present under the bed.|Она спрятала подарок под кроватью.|t|The hotel is hidden in the forest.|Отель спрятан в лесу.
+bite|h|t|I bit my tongue.|Я прикусил язык.|t|I have been bitten by mosquitoes all night.|Меня всю ночь кусали комары.
+freeze|n|g|My laptop froze during the call.|Ноутбук завис во время звонка.|f|The meat has been frozen.|Мясо заморожено.
+forgive|r|w|The client forgave our mistake.|Клиент простил нам ошибку.|r|You are forgiven.|Я тебя прощаю.
+tear|s|w|He tore up the old contract.|Он порвал старый договор.|h|The wallpaper has been torn off.|Старые обои содрали.
+steal|c|t|A pickpocket stole my phone on the metro.|В метро карманник украл у меня телефон.|g|My password has been stolen.|Мой пароль украли.
+swim|t|p|I swam a kilometre in the pool.|Я проплыл километр в бассейне.|t|Have you ever swum in a lake?|Ты когда-нибудь купался в озере?
+sing|p|r|We sang songs by the fire.|Мы пели песни у костра.|c|The anthem was sung before the match.|Перед матчем исполнили гимн.
+ring|g|w|My boss rang me at midnight.|Начальник позвонил мне в полночь.|h|Have you rung your mum?|Ты позвонил маме?
+wake|h|t|The birds woke us at dawn.|Птицы разбудили нас на рассвете.|h|I have been woken by the neighbours again.|Меня опять разбудили соседи.
+sink|t|d|My heart sank when I saw the bill.|У меня упало сердце, когда я увидел счёт.|t|The old ship has sunk near the coast.|Старый корабль затонул у берега.
+shrink|s|d|The company shrank to ten people.|Компания сократилась до десяти человек.|d|Our savings have shrunk.|Наши сбережения уменьшились.
+blow|n|f|She blew out the candles.|Она задула свечи.|h|The roof was blown off in the storm.|Крышу сорвало во время бури.
+swear|r|w|The new mayor swore an oath.|Новый мэр принёс присягу.|r|I have sworn never to go back there.|Я поклялся никогда туда не возвращаться.
+withdraw|d|w|He withdrew his application.|Он отозвал своё заявление.|s|The product has been withdrawn from sale.|Товар сняли с продажи.
+arise|w|t|Some difficulties arose at the border.|На границе возникли трудности.|r|A new question has arisen.|Возник новый вопрос.
+forbid|c|h|My parents forbade me to go out.|Родители запретили мне выходить из дома.|c|Parking is forbidden here.|Парковка здесь запрещена.
+bear|h|w|She bore the pain bravely.|Она мужественно терпела боль.|r|Their daughter was born in May.|Их дочь родилась в мае.
+overtake|t|w|China overtook the USA in sales.|Китай обогнал США по продажам.|w|Our competitors have overtaken us.|Конкуренты нас обогнали.
+undergo|m|g|The app underwent major changes.|Приложение сильно изменилось.|c|The museum has undergone renovation.|В музее провели реконструкцию.
+mistake|r|t|We mistook the hotel for a hospital.|Мы приняли отель за больницу.|w|You were mistaken about the date.|Ты ошибся с датой.
+rewrite|w|l|She rewrote her CV in English.|Она переписала резюме на английском.|c|The rules have been rewritten.|Правила переписали.

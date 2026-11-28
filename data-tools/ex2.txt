@@ -1,0 +1,44 @@
+spend|t|d|I spent too much on clothes.|Я потратил слишком много на одежду.|w|The whole budget has been spent.|Весь бюджет потрачен.
+cut|w|h|I cut my finger while cooking.|Я порезал палец, когда готовил.|c|The electricity was cut off for an hour.|На час отключили электричество.
+rise|h|n|The sun rose at six.|Солнце взошло в шесть.|w|Our sales have risen by ten percent.|Наши продажи выросли на десять процентов.
+drive|w|t|We drove along the coast.|Мы ехали вдоль побережья.|r|Have you ever driven on the left?|Ты когда-нибудь ездил по левой стороне?
+buy|s|h|I bought a new sofa.|Я купил новый диван.|t|Have you bought the tickets?|Ты купил билеты?
+wear|w|r|She wore a red dress to the wedding.|На свадьбу она надела красное платье.|s|These shoes have never been worn.|Эти туфли ни разу не надевали.
+choose|t|f|We chose the vegetarian menu.|Мы выбрали вегетарианское меню.|w|She has been chosen as team leader.|Её выбрали руководителем команды.
+seek|w|m|He sought help from a doctor.|Он обратился за помощью к врачу.|w|Experienced drivers are sought for the new routes.|На новые маршруты ищут опытных водителей.
+throw|h|p|He threw the ball to the dog.|Он бросил мяч собаке.|h|The old furniture has been thrown away.|Старую мебель выбросили.
+deal|w|d|The bank dealt with my request quickly.|Банк быстро рассмотрел мою заявку.|h|The problem has been dealt with.|С проблемой разобрались.
+win|w|p|She won a trip to Paris.|Она выиграла поездку в Париж.|p|Our team has won three games in a row.|Наша команда выиграла три игры подряд.
+forget|g|r|I forgot her birthday.|Я забыл про её день рождения.|t|Have you forgotten your passport?|Ты не забыл паспорт?
+sell|h|s|The shop sold out of bread by noon.|К полудню в магазине закончился хлеб.|c|All the tickets have been sold.|Все билеты проданы.
+catch|t|p|My son caught a big fish.|Мой сын поймал большую рыбу.|c|The thief was caught on camera.|Вора сняла камера.
+eat|f|m|I ate too much at the party.|Я переел на вечеринке.|f|Have you eaten yet?|Ты уже поел?
+teach|l|w|She taught English for ten years.|Она десять лет преподавала английский.|l|We were taught to say thank you.|Нас учили говорить спасибо.
+fight|r|m|He fought the illness for a year.|Он год боролся с болезнью.|c|The fire was fought by fifty firefighters.|Пожар тушили пятьдесят пожарных.
+drink|f|t|We drank local wine in Georgia.|В Грузии мы пили местное вино.|f|Who has drunk all the juice?|Кто выпил весь сок?
+sleep|m|t|We slept in a tent.|Мы спали в палатке.|m|I haven't slept well for a week.|Я неделю плохо сплю.
+fly|t|w|The time flew by.|Время пролетело незаметно.|t|Have you ever flown with this airline?|Ты летал этой авиакомпанией?
+hang|h|w|They hung the pictures in the hall.|Они повесили картины в коридоре.|c|Lights have been hung along the street.|Вдоль улицы развесили гирлянды.
+shake|w|f|I shook the bottle before opening it.|Я встряхнул бутылку, прежде чем открыть.|r|She was shaken by the news.|Новость её потрясла.
+ride|p|t|We rode camels in the desert.|В пустыне мы катались на верблюдах.|p|Have you ever ridden a horse?|Ты когда-нибудь ездил верхом?
+show|w|t|The guide showed us the old town.|Гид показал нам старый город.|c|The film is shown every evening.|Фильм показывают каждый вечер.
+hit|n|m|I hit my head on the door.|Я ударился головой о дверь.|c|The town was hit by floods.|Город пострадал от наводнения.
+cost|h|t|The tickets cost fifty euros.|Билеты стоили пятьдесят евро.|w|The delay has cost us a client.|Задержка стоила нам клиента.
+shut|s|h|She shut the window because of the noise.|Она закрыла окно из-за шума.|c|The museum has been shut for repairs.|Музей закрыт на ремонт.
+hurt|p|r|His words hurt me.|Его слова меня задели.|m|Nobody was hurt in the accident.|В аварии никто не пострадал.
+spread|c|f|I spread butter on the toast.|Я намазал тост маслом.|m|The flu has spread across the city.|Грипп распространился по городу.
+quit|w|m|I quit smoking last year.|В прошлом году я бросил курить.|p|Have you quit the gym already?|Ты уже бросил спортзал?
+bet|d|p|I bet you ten dollars he would be late.|Я поспорил с тобой на десять долларов, что он опоздает.|d|He has bet on the wrong horse again.|Он опять поставил не на ту лошадь.
+burst|h|r|She burst into tears.|Она расплакалась.|h|The balloon has burst.|Шарик лопнул.
+upset|r|m|The fish upset my stomach.|От рыбы у меня расстроился желудок.|w|The boss was upset about the delay.|Начальник был расстроен из-за задержки.
+split|f|r|They split up after five years.|Они расстались через пять лет.|w|The class was split into two groups.|Класс разделили на две группы.
+forecast|n|w|The experts forecast a rise in prices.|Эксперты спрогнозировали рост цен.|n|Snow has been forecast for tomorrow.|На завтра обещают снег.
+broadcast|p|w|They broadcast the match live yesterday.|Вчера матч транслировали в прямом эфире.|c|The concert will be broadcast online.|Концерт будут транслировать онлайн.
+feed|h|t|We fed the ducks in the park.|Мы покормили уток в парке.|h|The baby has just been fed.|Малыша только что покормили.
+lend|d|l|She lent me her notes.|Она дала мне свои конспекты.|h|The car was lent to us for the weekend.|Нам одолжили машину на выходные.
+bend|p|m|I bent my knee and felt pain.|Я согнул колено и почувствовал боль.|h|The fork is bent.|Вилка погнута.
+light|p|f|We lit candles on the cake.|Мы зажгли свечи на торте.|c|The square is lit at night.|Площадь освещена ночью.
+shoot|w|p|He shot a great goal.|Он забил отличный гол.|c|The film was shot in Prague.|Фильм снимали в Праге.
+dig|h|n|The dog dug a hole in the garden.|Собака выкопала яму в саду.|c|The road has been dug up again.|Дорогу опять раскопали.
+stick|c|l|I stuck a note on the fridge.|Я приклеил записку на холодильник.|h|The door has stuck again.|Дверь опять заклинило.
+sweep|h|n|The storm swept across the country.|Буря пронеслась по стране.|c|The streets are swept every morning.|Улицы подметают каждое утро.

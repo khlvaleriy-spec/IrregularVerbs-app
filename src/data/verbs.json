@@ -1,0 +1,7390 @@
+[
+ {
+  "id": "be",
+  "base": "be",
+  "past": [
+   "was",
+   "were"
+  ],
+  "participle": [
+   "been"
+  ],
+  "ru": "быть",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 6,
+  "freqRank": 1,
+  "note": "was — с I/he/she/it, were — с you/we/they",
+  "examples": [
+   {
+    "en": "I have been to London twice.",
+    "ru": "Я был в Лондоне дважды.",
+    "form": "participle",
+    "topic": "путешествия"
+   },
+   {
+    "en": "The kitchen was a mess after the party.",
+    "ru": "После вечеринки на кухне был беспорядок.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "She has been ill since Monday.",
+    "ru": "Она болеет с понедельника.",
+    "form": "participle",
+    "topic": "здоровье",
+    "ukus": [
+     {
+      "uk": "ill",
+      "us": "sick",
+      "ru": "болен"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "have",
+  "base": "have",
+  "past": [
+   "had"
+  ],
+  "participle": [
+   "had"
+  ],
+  "ru": "иметь",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 95,
+  "freqRank": 2,
+  "examples": [
+   {
+    "en": "We had a meeting this morning.",
+    "ru": "У нас была встреча сегодня утром.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "We had pizza for dinner.",
+    "ru": "На ужин у нас была пицца.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "We have had a lot of fun together.",
+    "ru": "Мы с вами отлично повеселились.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "do",
+  "base": "do",
+  "past": [
+   "did"
+  ],
+  "participle": [
+   "done"
+  ],
+  "ru": "делать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 58,
+  "freqRank": 3,
+  "examples": [
+   {
+    "en": "Have you done the report yet?",
+    "ru": "Ты уже сделал отчёт?",
+    "form": "participle",
+    "topic": "работа"
+   },
+   {
+    "en": "I did the washing up after dinner.",
+    "ru": "После ужина я помыл посуду.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "Have you ever done yoga?",
+    "ru": "Ты когда-нибудь занимался йогой?",
+    "form": "participle",
+    "topic": "спорт и отдых"
+   }
+  ]
+ },
+ {
+  "id": "say",
+  "base": "say",
+  "past": [
+   "said"
+  ],
+  "participle": [
+   "said"
+  ],
+  "ru": "сказать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 197,
+  "freqRank": 4,
+  "examples": [
+   {
+    "en": "She said the train was late.",
+    "ru": "Она сказала, что поезд опаздывает.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "He said sorry and left.",
+    "ru": "Он извинился и ушёл.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "It is said that the company will close.",
+    "ru": "Говорят, что компания закроется.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "go",
+  "base": "go",
+  "past": [
+   "went"
+  ],
+  "participle": [
+   "gone"
+  ],
+  "ru": "идти, ехать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 89,
+  "freqRank": 5,
+  "examples": [
+   {
+    "en": "They went to Spain last summer.",
+    "ru": "Прошлым летом они ездили в Испанию.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "We went to the cinema on Friday.",
+    "ru": "В пятницу мы ходили в кино.",
+    "form": "past",
+    "topic": "спорт и отдых",
+    "ukus": [
+     {
+      "uk": "cinema",
+      "us": "movie theater",
+      "ru": "кинотеатр"
+     }
+    ]
+   },
+   {
+    "en": "My colleague has gone home already.",
+    "ru": "Мой коллега уже ушёл домой.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "get",
+  "base": "get",
+  "past": [
+   "got"
+  ],
+  "participle": [
+   "got"
+  ],
+  "ru": "получать, становиться",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 85,
+  "freqRank": 6,
+  "note": null,
+  "examples": [
+   {
+    "en": "I got your email yesterday.",
+    "ru": "Я получил твоё письмо вчера.",
+    "form": "past",
+    "topic": "техника"
+   },
+   {
+    "en": "I got a cold last week.",
+    "ru": "На прошлой неделе я простудился.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "We have got lost again.",
+    "ru": "Мы опять заблудились.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ],
+  "us": {
+   "participle": [
+    "gotten"
+   ]
+  },
+  "usNote": "В Британии V3 — got (I've got = у меня есть; I've got lost). В США gotten значит «получил, стал»: I've gotten better, а have got остаётся для «иметь».",
+  "usExample": {
+   "en": "We have gotten lost again.",
+   "ru": "Мы опять заблудились."
+  }
+ },
+ {
+  "id": "make",
+  "base": "make",
+  "past": [
+   "made"
+  ],
+  "participle": [
+   "made"
+  ],
+  "ru": "делать, создавать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 125,
+  "freqRank": 7,
+  "examples": [
+   {
+    "en": "We made a decision.",
+    "ru": "Мы приняли решение.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "She made a delicious soup.",
+    "ru": "Она сварила вкусный суп.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "This table is made of oak.",
+    "ru": "Этот стол сделан из дуба.",
+    "form": "participle",
+    "topic": "покупки"
+   }
+  ]
+ },
+ {
+  "id": "know",
+  "base": "know",
+  "past": [
+   "knew"
+  ],
+  "participle": [
+   "known"
+  ],
+  "ru": "знать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 112,
+  "freqRank": 8,
+  "examples": [
+   {
+    "en": "I have known him for years.",
+    "ru": "Я знаю его много лет.",
+    "form": "participle",
+    "topic": "отношения"
+   },
+   {
+    "en": "I knew the answer but forgot it.",
+    "ru": "Я знал ответ, но забыл его.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "The city is known for its bridges.",
+    "ru": "Город известен своими мостами.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "think",
+  "base": "think",
+  "past": [
+   "thought"
+  ],
+  "participle": [
+   "thought"
+  ],
+  "ru": "думать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 261,
+  "freqRank": 9,
+  "examples": [
+   {
+    "en": "I thought it was a good idea.",
+    "ru": "Я думал, это хорошая идея.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "We thought the hotel was closer.",
+    "ru": "Мы думали, что отель ближе.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "Have you thought about moving?",
+    "ru": "Ты думал о переезде?",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "take",
+  "base": "take",
+  "past": [
+   "took"
+  ],
+  "participle": [
+   "taken"
+  ],
+  "ru": "брать, занимать (время)",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 257,
+  "freqRank": 10,
+  "examples": [
+   {
+    "en": "The trip took three hours.",
+    "ru": "Поездка заняла три часа.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "I took a painkiller.",
+    "ru": "Я принял обезболивающее.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "All the seats are taken.",
+    "ru": "Все места заняты.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "see",
+  "base": "see",
+  "past": [
+   "saw"
+  ],
+  "participle": [
+   "seen"
+  ],
+  "ru": "видеть",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 198,
+  "freqRank": 11,
+  "examples": [
+   {
+    "en": "Have you seen my keys?",
+    "ru": "Ты не видел мои ключи?",
+    "form": "participle",
+    "topic": "дом"
+   },
+   {
+    "en": "We saw a great film last night.",
+    "ru": "Вчера вечером мы посмотрели отличный фильм.",
+    "form": "past",
+    "topic": "спорт и отдых",
+    "ukus": [
+     {
+      "uk": "film",
+      "us": "movie",
+      "ru": "фильм"
+     }
+    ]
+   },
+   {
+    "en": "I have never seen the ocean.",
+    "ru": "Я никогда не видел океан.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "come",
+  "base": "come",
+  "past": [
+   "came"
+  ],
+  "participle": [
+   "come"
+  ],
+  "ru": "приходить",
+  "group": "ABA",
+  "tier": "core",
+  "sourceNo": 48,
+  "freqRank": 12,
+  "examples": [
+   {
+    "en": "He came home late.",
+    "ru": "Он пришёл домой поздно.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "My parents came to visit us.",
+    "ru": "Ко мне в гости приехали родители.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "Your order has come.",
+    "ru": "Твой заказ пришёл.",
+    "form": "participle",
+    "topic": "покупки"
+   }
+  ]
+ },
+ {
+  "id": "find",
+  "base": "find",
+  "past": [
+   "found"
+  ],
+  "participle": [
+   "found"
+  ],
+  "ru": "находить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 69,
+  "freqRank": 13,
+  "examples": [
+   {
+    "en": "I found a cheap flight.",
+    "ru": "Я нашёл дешёвый билет на самолёт.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "We found a nice flat near the park.",
+    "ru": "Мы нашли хорошую квартиру рядом с парком.",
+    "form": "past",
+    "topic": "дом",
+    "ukus": [
+     {
+      "uk": "flat",
+      "us": "apartment",
+      "ru": "квартира"
+     }
+    ]
+   },
+   {
+    "en": "The mistake was found in the report.",
+    "ru": "Ошибку нашли в отчёте.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "give",
+  "base": "give",
+  "past": [
+   "gave"
+  ],
+  "participle": [
+   "given"
+  ],
+  "ru": "давать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 88,
+  "freqRank": 14,
+  "examples": [
+   {
+    "en": "My boss gave me a day off.",
+    "ru": "Начальник дал мне выходной.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "He gave me flowers.",
+    "ru": "Он подарил мне цветы.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "We were given a lot of homework.",
+    "ru": "Нам задали много домашней работы.",
+    "form": "participle",
+    "topic": "учёба"
+   }
+  ]
+ },
+ {
+  "id": "tell",
+  "base": "tell",
+  "past": [
+   "told"
+  ],
+  "participle": [
+   "told"
+  ],
+  "ru": "рассказывать, сообщать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 260,
+  "freqRank": 15,
+  "examples": [
+   {
+    "en": "Nobody told me about the change.",
+    "ru": "Никто не сказал мне об изменении.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "She told me a funny story.",
+    "ru": "Она рассказала мне смешную историю.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "We were told to wait at the gate.",
+    "ru": "Нам сказали ждать у выхода на посадку.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "become",
+  "base": "become",
+  "past": [
+   "became"
+  ],
+  "participle": [
+   "become"
+  ],
+  "ru": "становиться",
+  "group": "ABA",
+  "tier": "core",
+  "sourceNo": 9,
+  "freqRank": 16,
+  "examples": [
+   {
+    "en": "She became a manager last year.",
+    "ru": "В прошлом году она стала менеджером.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The street became very busy.",
+    "ru": "Улица стала очень оживлённой.",
+    "form": "past",
+    "topic": "город"
+   },
+   {
+    "en": "He has become a good friend.",
+    "ru": "Он стал хорошим другом.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "leave",
+  "base": "leave",
+  "past": [
+   "left"
+  ],
+  "participle": [
+   "left"
+  ],
+  "ru": "уходить, оставлять",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 119,
+  "freqRank": 17,
+  "examples": [
+   {
+    "en": "I left my phone at the office.",
+    "ru": "Я оставил телефон в офисе.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Our train left at seven.",
+    "ru": "Наш поезд ушёл в семь.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "Nothing was left in the fridge.",
+    "ru": "В холодильнике ничего не осталось.",
+    "form": "participle",
+    "topic": "еда"
+   }
+  ]
+ },
+ {
+  "id": "feel",
+  "base": "feel",
+  "past": [
+   "felt"
+  ],
+  "participle": [
+   "felt"
+  ],
+  "ru": "чувствовать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 67,
+  "freqRank": 18,
+  "examples": [
+   {
+    "en": "I felt tired after the flight.",
+    "ru": "После перелёта я чувствовал усталость.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "I felt nervous before the date.",
+    "ru": "Перед свиданием я нервничал.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "I have felt much better since I started running.",
+    "ru": "С тех пор как начал бегать, я чувствую себя гораздо лучше.",
+    "form": "participle",
+    "topic": "здоровье"
+   }
+  ]
+ },
+ {
+  "id": "put",
+  "base": "put",
+  "past": [
+   "put"
+  ],
+  "participle": [
+   "put"
+  ],
+  "ru": "класть",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 172,
+  "freqRank": 19,
+  "examples": [
+   {
+    "en": "I put the documents on your desk.",
+    "ru": "Я положил документы тебе на стол.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "I put the kettle on.",
+    "ru": "Я поставил чайник.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The prices have been put up again.",
+    "ru": "Цены снова подняли.",
+    "form": "participle",
+    "topic": "покупки"
+   }
+  ]
+ },
+ {
+  "id": "bring",
+  "base": "bring",
+  "past": [
+   "brought"
+  ],
+  "participle": [
+   "brought"
+  ],
+  "ru": "приносить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 32,
+  "freqRank": 20,
+  "examples": [
+   {
+    "en": "She brought coffee for everyone.",
+    "ru": "Она принесла всем кофе.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "We brought some souvenirs from Italy.",
+    "ru": "Мы привезли сувениры из Италии.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "Have you brought the wine?",
+    "ru": "Ты принёс вино?",
+    "form": "participle",
+    "topic": "еда"
+   }
+  ]
+ },
+ {
+  "id": "begin",
+  "base": "begin",
+  "past": [
+   "began"
+  ],
+  "participle": [
+   "begun"
+  ],
+  "ru": "начинать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 12,
+  "freqRank": 21,
+  "examples": [
+   {
+    "en": "The meeting began at nine.",
+    "ru": "Совещание началось в девять.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "It began to rain.",
+    "ru": "Начался дождь.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "The course has already begun.",
+    "ru": "Курс уже начался.",
+    "form": "participle",
+    "topic": "учёба"
+   }
+  ]
+ },
+ {
+  "id": "keep",
+  "base": "keep",
+  "past": [
+   "kept"
+  ],
+  "participle": [
+   "kept"
+  ],
+  "ru": "хранить, продолжать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 108,
+  "freqRank": 22,
+  "examples": [
+   {
+    "en": "He kept the receipt.",
+    "ru": "Он сохранил чек.",
+    "form": "past",
+    "topic": "покупки"
+   },
+   {
+    "en": "She kept her promise.",
+    "ru": "Она сдержала обещание.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The keys are kept in the drawer.",
+    "ru": "Ключи хранятся в ящике.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "hold",
+  "base": "hold",
+  "past": [
+   "held"
+  ],
+  "participle": [
+   "held"
+  ],
+  "ru": "держать, проводить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 101,
+  "freqRank": 23,
+  "examples": [
+   {
+    "en": "We held the conference online.",
+    "ru": "Мы провели конференцию онлайн.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "He held my hand.",
+    "ru": "Он держал меня за руку.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The flight was held for an hour.",
+    "ru": "Рейс задержали на час.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "write",
+  "base": "write",
+  "past": [
+   "wrote"
+  ],
+  "participle": [
+   "written"
+  ],
+  "ru": "писать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 296,
+  "freqRank": 24,
+  "examples": [
+   {
+    "en": "I have written to the bank.",
+    "ru": "Я написал в банк.",
+    "form": "participle",
+    "topic": "работа"
+   },
+   {
+    "en": "I wrote an essay in English.",
+    "ru": "Я написал эссе на английском.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "The sign is written in three languages.",
+    "ru": "Табличка написана на трёх языках.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "stand",
+  "base": "stand",
+  "past": [
+   "stood"
+  ],
+  "participle": [
+   "stood"
+  ],
+  "ru": "стоять",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 240,
+  "freqRank": 25,
+  "examples": [
+   {
+    "en": "We stood in the queue for an hour.",
+    "ru": "Мы стояли в очереди час.",
+    "form": "past",
+    "topic": "город",
+    "ukus": [
+     {
+      "uk": "queue",
+      "us": "line",
+      "ru": "очередь"
+     }
+    ]
+   },
+   {
+    "en": "We stood at the top of the mountain.",
+    "ru": "Мы стояли на вершине горы.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "He has stood by me in difficult times.",
+    "ru": "Он поддерживал меня в трудные времена.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "hear",
+  "base": "hear",
+  "past": [
+   "heard"
+  ],
+  "participle": [
+   "heard"
+  ],
+  "ru": "слышать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 96,
+  "freqRank": 26,
+  "examples": [
+   {
+    "en": "Have you heard the news?",
+    "ru": "Ты слышал новости?",
+    "form": "participle",
+    "topic": "работа"
+   },
+   {
+    "en": "I heard a strange noise at night.",
+    "ru": "Ночью я услышал странный шум.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "I haven't heard from her for months.",
+    "ru": "Я месяцами ничего о ней не слышал.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "let",
+  "base": "let",
+  "past": [
+   "let"
+  ],
+  "participle": [
+   "let"
+  ],
+  "ru": "позволять",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 121,
+  "freqRank": 27,
+  "examples": [
+   {
+    "en": "They let us leave early.",
+    "ru": "Нам разрешили уйти пораньше.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "We let the kids stay up late.",
+    "ru": "Мы разрешили детям лечь попозже.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The flat has been let to students.",
+    "ru": "Квартиру сдали студентам.",
+    "form": "participle",
+    "topic": "дом",
+    "ukus": [
+     {
+      "uk": "flat",
+      "us": "apartment",
+      "ru": "квартира"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mean",
+  "base": "mean",
+  "past": [
+   "meant"
+  ],
+  "participle": [
+   "meant"
+  ],
+  "ru": "значить, иметь в виду",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 127,
+  "freqRank": 28,
+  "examples": [
+   {
+    "en": "I meant to call you.",
+    "ru": "Я собирался тебе позвонить.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The delay meant we missed the meeting.",
+    "ru": "Из-за задержки мы пропустили совещание.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "This book was meant for beginners.",
+    "ru": "Эта книга предназначалась для начинающих.",
+    "form": "participle",
+    "topic": "учёба"
+   }
+  ]
+ },
+ {
+  "id": "set",
+  "base": "set",
+  "past": [
+   "set"
+  ],
+  "participle": [
+   "set"
+  ],
+  "ru": "устанавливать",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 202,
+  "freqRank": 29,
+  "examples": [
+   {
+    "en": "I set an alarm for six.",
+    "ru": "Я поставил будильник на шесть.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "We set a deadline for Friday.",
+    "ru": "Мы назначили крайний срок на пятницу.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The film is set in Moscow.",
+    "ru": "Действие фильма происходит в Москве.",
+    "form": "participle",
+    "topic": "город",
+    "ukus": [
+     {
+      "uk": "film",
+      "us": "movie",
+      "ru": "фильм"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "meet",
+  "base": "meet",
+  "past": [
+   "met"
+  ],
+  "participle": [
+   "met"
+  ],
+  "ru": "встречать, знакомиться",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 128,
+  "freqRank": 30,
+  "examples": [
+   {
+    "en": "We met at a conference.",
+    "ru": "Мы познакомились на конференции.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "We met our guide at the airport.",
+    "ru": "Мы встретились с гидом в аэропорту.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "Have you met my wife?",
+    "ru": "Ты знаком с моей женой?",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "run",
+  "base": "run",
+  "past": [
+   "ran"
+  ],
+  "participle": [
+   "run"
+  ],
+  "ru": "бежать, управлять",
+  "group": "ABA",
+  "tier": "core",
+  "sourceNo": 195,
+  "freqRank": 31,
+  "examples": [
+   {
+    "en": "She has run her own business for five years.",
+    "ru": "Она пять лет ведёт свой бизнес.",
+    "form": "participle",
+    "topic": "работа"
+   },
+   {
+    "en": "I ran five kilometres this morning.",
+    "ru": "Утром я пробежал пять километров.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "We have run out of milk.",
+    "ru": "У нас закончилось молоко.",
+    "form": "participle",
+    "topic": "покупки"
+   }
+  ]
+ },
+ {
+  "id": "pay",
+  "base": "pay",
+  "past": [
+   "paid"
+  ],
+  "participle": [
+   "paid"
+  ],
+  "ru": "платить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 168,
+  "freqRank": 32,
+  "examples": [
+   {
+    "en": "I paid the bill online.",
+    "ru": "Я оплатил счёт онлайн.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "Who paid for lunch?",
+    "ru": "Кто заплатил за обед?",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "I haven't been paid this month.",
+    "ru": "Мне ещё не заплатили за этот месяц.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "sit",
+  "base": "sit",
+  "past": [
+   "sat"
+  ],
+  "participle": [
+   "sat"
+  ],
+  "ru": "сидеть",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 218,
+  "freqRank": 33,
+  "examples": [
+   {
+    "en": "We sat in the garden all evening.",
+    "ru": "Мы весь вечер сидели в саду.",
+    "form": "past",
+    "topic": "дом",
+    "ukus": [
+     {
+      "uk": "garden",
+      "us": "yard",
+      "ru": "сад, двор у дома"
+     }
+    ]
+   },
+   {
+    "en": "I sat next to the new manager.",
+    "ru": "Я сидел рядом с новым менеджером.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Have you ever sat in business class?",
+    "ru": "Ты когда-нибудь летал бизнес-классом?",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "speak",
+  "base": "speak",
+  "past": [
+   "spoke"
+  ],
+  "participle": [
+   "spoken"
+  ],
+  "ru": "говорить",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 228,
+  "freqRank": 34,
+  "examples": [
+   {
+    "en": "Have you spoken to the client?",
+    "ru": "Ты говорил с клиентом?",
+    "form": "participle",
+    "topic": "работа"
+   },
+   {
+    "en": "The guide spoke very fast.",
+    "ru": "Гид говорил очень быстро.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "English is spoken all over the world.",
+    "ru": "На английском говорят по всему миру.",
+    "form": "participle",
+    "topic": "учёба"
+   }
+  ]
+ },
+ {
+  "id": "lie",
+  "base": "lie",
+  "past": [
+   "lay"
+  ],
+  "participle": [
+   "lain"
+  ],
+  "ru": "лежать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 122,
+  "freqRank": 35,
+  "note": "не путать: lie — lied — lied (врать)",
+  "examples": [
+   {
+    "en": "He lay on the beach all day.",
+    "ru": "Он весь день лежал на пляже.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "I lay in bed with a fever.",
+    "ru": "Я лежал в постели с температурой.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "The book has lain on the shelf for years.",
+    "ru": "Книга годами лежала на полке.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "lead",
+  "base": "lead",
+  "past": [
+   "led"
+  ],
+  "participle": [
+   "led"
+  ],
+  "ru": "вести, руководить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 115,
+  "freqRank": 36,
+  "examples": [
+   {
+    "en": "She led the project.",
+    "ru": "Она руководила проектом.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The path led to the lake.",
+    "ru": "Тропинка вела к озеру.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "The tour was led by a local historian.",
+    "ru": "Экскурсию вёл местный историк.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "read",
+  "base": "read",
+  "past": [
+   "read"
+  ],
+  "participle": [
+   "read"
+  ],
+  "ru": "читать",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 174,
+  "freqRank": 37,
+  "note": "пишется одинаково, но читается [ri:d] — [red] — [red]; в источнике red — остаток транскрипции [red], убран",
+  "examples": [
+   {
+    "en": "I read the contract twice.",
+    "ru": "Я прочитал договор дважды.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "I read the news on the train.",
+    "ru": "Я читал новости в поезде.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "Have you read this book?",
+    "ru": "Ты читал эту книгу?",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "grow",
+  "base": "grow",
+  "past": [
+   "grew"
+  ],
+  "participle": [
+   "grown"
+  ],
+  "ru": "расти, выращивать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 92,
+  "freqRank": 38,
+  "examples": [
+   {
+    "en": "The company has grown fast.",
+    "ru": "Компания быстро выросла.",
+    "form": "participle",
+    "topic": "работа"
+   },
+   {
+    "en": "My grandmother grew tomatoes.",
+    "ru": "Бабушка выращивала помидоры.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The children have grown so much!",
+    "ru": "Как выросли дети!",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "lose",
+  "base": "lose",
+  "past": [
+   "lost"
+  ],
+  "participle": [
+   "lost"
+  ],
+  "ru": "терять, проигрывать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 124,
+  "freqRank": 39,
+  "examples": [
+   {
+    "en": "I lost my wallet.",
+    "ru": "Я потерял кошелёк.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "Our team lost the match.",
+    "ru": "Наша команда проиграла матч.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "I have lost three kilos.",
+    "ru": "Я похудел на три килограмма.",
+    "form": "participle",
+    "topic": "здоровье"
+   }
+  ]
+ },
+ {
+  "id": "fall",
+  "base": "fall",
+  "past": [
+   "fell"
+  ],
+  "participle": [
+   "fallen"
+  ],
+  "ru": "падать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 65,
+  "freqRank": 40,
+  "examples": [
+   {
+    "en": "Prices have fallen.",
+    "ru": "Цены упали.",
+    "form": "participle",
+    "topic": "деньги"
+   },
+   {
+    "en": "The temperature fell below zero.",
+    "ru": "Температура опустилась ниже нуля.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "They have fallen in love.",
+    "ru": "Они влюбились.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "send",
+  "base": "send",
+  "past": [
+   "sent"
+  ],
+  "participle": [
+   "sent"
+  ],
+  "ru": "отправлять",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 201,
+  "freqRank": 41,
+  "examples": [
+   {
+    "en": "I sent you the file.",
+    "ru": "Я отправил тебе файл.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "I sent her a birthday card.",
+    "ru": "Я отправил ей открытку на день рождения.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "Your parcel has been sent.",
+    "ru": "Ваша посылка отправлена.",
+    "form": "participle",
+    "topic": "покупки"
+   }
+  ]
+ },
+ {
+  "id": "build",
+  "base": "build",
+  "past": [
+   "built"
+  ],
+  "participle": [
+   "built"
+  ],
+  "ru": "строить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 35,
+  "freqRank": 42,
+  "examples": [
+   {
+    "en": "They built a new office.",
+    "ru": "Они построили новый офис.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "They built a bridge across the river.",
+    "ru": "Через реку построили мост.",
+    "form": "past",
+    "topic": "город"
+   },
+   {
+    "en": "Our house was built in 1970.",
+    "ru": "Наш дом построен в 1970 году.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "understand",
+  "base": "understand",
+  "past": [
+   "understood"
+  ],
+  "participle": [
+   "understood"
+  ],
+  "ru": "понимать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 273,
+  "freqRank": 43,
+  "examples": [
+   {
+    "en": "I understood everything.",
+    "ru": "Я всё понял.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "I understood the instructions.",
+    "ru": "Я понял инструкцию.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Have you understood the rule?",
+    "ru": "Ты понял правило?",
+    "form": "participle",
+    "topic": "учёба"
+   }
+  ]
+ },
+ {
+  "id": "draw",
+  "base": "draw",
+  "past": [
+   "drew"
+  ],
+  "participle": [
+   "drawn"
+  ],
+  "ru": "рисовать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 59,
+  "freqRank": 44,
+  "examples": [
+   {
+    "en": "She drew a plan of the flat.",
+    "ru": "Она нарисовала план квартиры.",
+    "form": "past",
+    "topic": "дом",
+    "ukus": [
+     {
+      "uk": "flat",
+      "us": "apartment",
+      "ru": "квартира"
+     }
+    ]
+   },
+   {
+    "en": "I drew some money from the cashpoint.",
+    "ru": "Я снял деньги в банкомате.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "My son has drawn a picture for you.",
+    "ru": "Мой сын нарисовал для тебя картинку.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "break",
+  "base": "break",
+  "past": [
+   "broke"
+  ],
+  "participle": [
+   "broken"
+  ],
+  "ru": "ломать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 30,
+  "freqRank": 45,
+  "examples": [
+   {
+    "en": "I have broken my glasses.",
+    "ru": "Я разбил очки.",
+    "form": "participle",
+    "topic": "дом"
+   },
+   {
+    "en": "He broke his leg skiing.",
+    "ru": "Он сломал ногу, катаясь на лыжах.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "The printer is broken again.",
+    "ru": "Принтер опять сломался.",
+    "form": "participle",
+    "topic": "техника"
+   }
+  ]
+ },
+ {
+  "id": "spend",
+  "base": "spend",
+  "past": [
+   "spent"
+  ],
+  "participle": [
+   "spent"
+  ],
+  "ru": "тратить, проводить (время)",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 231,
+  "freqRank": 46,
+  "examples": [
+   {
+    "en": "We spent a week in Rome.",
+    "ru": "Мы провели неделю в Риме.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "I spent too much on clothes.",
+    "ru": "Я потратил слишком много на одежду.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "The whole budget has been spent.",
+    "ru": "Весь бюджет потрачен.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "cut",
+  "base": "cut",
+  "past": [
+   "cut"
+  ],
+  "participle": [
+   "cut"
+  ],
+  "ru": "резать, сокращать",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 53,
+  "freqRank": 47,
+  "examples": [
+   {
+    "en": "They cut the budget.",
+    "ru": "Они урезали бюджет.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "I cut my finger while cooking.",
+    "ru": "Я порезал палец, когда готовил.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The electricity was cut off for an hour.",
+    "ru": "На час отключили электричество.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "rise",
+  "base": "rise",
+  "past": [
+   "rose"
+  ],
+  "participle": [
+   "risen"
+  ],
+  "ru": "подниматься",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 193,
+  "freqRank": 48,
+  "examples": [
+   {
+    "en": "Rents have risen again.",
+    "ru": "Аренда снова подорожала.",
+    "form": "participle",
+    "topic": "дом"
+   },
+   {
+    "en": "The sun rose at six.",
+    "ru": "Солнце взошло в шесть.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "Our sales have risen by ten percent.",
+    "ru": "Наши продажи выросли на десять процентов.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "drive",
+  "base": "drive",
+  "past": [
+   "drove"
+  ],
+  "participle": [
+   "driven"
+  ],
+  "ru": "водить машину",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 62,
+  "freqRank": 49,
+  "examples": [
+   {
+    "en": "I drove to work.",
+    "ru": "Я поехал на работу на машине.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "We drove along the coast.",
+    "ru": "Мы ехали вдоль побережья.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "Have you ever driven on the left?",
+    "ru": "Ты когда-нибудь ездил по левой стороне?",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "buy",
+  "base": "buy",
+  "past": [
+   "bought"
+  ],
+  "participle": [
+   "bought"
+  ],
+  "ru": "покупать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 39,
+  "freqRank": 50,
+  "examples": [
+   {
+    "en": "We bought a new car.",
+    "ru": "Мы купили новую машину.",
+    "form": "past",
+    "topic": "покупки"
+   },
+   {
+    "en": "I bought a new sofa.",
+    "ru": "Я купил новый диван.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "Have you bought the tickets?",
+    "ru": "Ты купил билеты?",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "wear",
+  "base": "wear",
+  "past": [
+   "wore"
+  ],
+  "participle": [
+   "worn"
+  ],
+  "ru": "носить (одежду)",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 284,
+  "freqRank": 51,
+  "examples": [
+   {
+    "en": "He wore a suit to the interview.",
+    "ru": "На собеседование он надел костюм.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "She wore a red dress to the wedding.",
+    "ru": "На свадьбу она надела красное платье.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "These shoes have never been worn.",
+    "ru": "Эти туфли ни разу не надевали.",
+    "form": "participle",
+    "topic": "покупки"
+   }
+  ]
+ },
+ {
+  "id": "choose",
+  "base": "choose",
+  "past": [
+   "chose"
+  ],
+  "participle": [
+   "chosen"
+  ],
+  "ru": "выбирать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 45,
+  "freqRank": 52,
+  "examples": [
+   {
+    "en": "Have you chosen a hotel?",
+    "ru": "Ты уже выбрал отель?",
+    "form": "participle",
+    "topic": "путешествия"
+   },
+   {
+    "en": "We chose the vegetarian menu.",
+    "ru": "Мы выбрали вегетарианское меню.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "She has been chosen as team leader.",
+    "ru": "Её выбрали руководителем команды.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "seek",
+  "base": "seek",
+  "past": [
+   "sought"
+  ],
+  "participle": [
+   "sought"
+  ],
+  "ru": "искать, добиваться",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 199,
+  "freqRank": 53,
+  "examples": [
+   {
+    "en": "They sought legal advice.",
+    "ru": "Они обратились за юридической консультацией.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "He sought help from a doctor.",
+    "ru": "Он обратился за помощью к врачу.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "Experienced drivers are sought for the new routes.",
+    "ru": "На новые маршруты ищут опытных водителей.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "throw",
+  "base": "throw",
+  "past": [
+   "threw"
+  ],
+  "participle": [
+   "thrown"
+  ],
+  "ru": "бросать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 263,
+  "freqRank": 54,
+  "examples": [
+   {
+    "en": "I threw away the old papers.",
+    "ru": "Я выбросил старые бумаги.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "He threw the ball to the dog.",
+    "ru": "Он бросил мяч собаке.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "The old furniture has been thrown away.",
+    "ru": "Старую мебель выбросили.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "deal",
+  "base": "deal",
+  "past": [
+   "dealt"
+  ],
+  "participle": [
+   "dealt"
+  ],
+  "ru": "иметь дело, разбираться",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 55,
+  "freqRank": 55,
+  "examples": [
+   {
+    "en": "She dealt with the complaint.",
+    "ru": "Она разобралась с жалобой.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The bank dealt with my request quickly.",
+    "ru": "Банк быстро рассмотрел мою заявку.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "The problem has been dealt with.",
+    "ru": "С проблемой разобрались.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "win",
+  "base": "win",
+  "past": [
+   "won"
+  ],
+  "participle": [
+   "won"
+  ],
+  "ru": "выигрывать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 289,
+  "freqRank": 56,
+  "examples": [
+   {
+    "en": "Our team won the contract.",
+    "ru": "Наша команда выиграла контракт.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "She won a trip to Paris.",
+    "ru": "Она выиграла поездку в Париж.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "Our team has won three games in a row.",
+    "ru": "Наша команда выиграла три игры подряд.",
+    "form": "participle",
+    "topic": "спорт и отдых"
+   }
+  ]
+ },
+ {
+  "id": "forget",
+  "base": "forget",
+  "past": [
+   "forgot"
+  ],
+  "participle": [
+   "forgotten"
+  ],
+  "ru": "забывать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 79,
+  "freqRank": 57,
+  "examples": [
+   {
+    "en": "I have forgotten my password.",
+    "ru": "Я забыл пароль.",
+    "form": "participle",
+    "topic": "техника"
+   },
+   {
+    "en": "I forgot her birthday.",
+    "ru": "Я забыл про её день рождения.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "Have you forgotten your passport?",
+    "ru": "Ты не забыл паспорт?",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "sell",
+  "base": "sell",
+  "past": [
+   "sold"
+  ],
+  "participle": [
+   "sold"
+  ],
+  "ru": "продавать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 200,
+  "freqRank": 58,
+  "examples": [
+   {
+    "en": "They sold their flat.",
+    "ru": "Они продали квартиру.",
+    "form": "past",
+    "topic": "дом",
+    "ukus": [
+     {
+      "uk": "flat",
+      "us": "apartment",
+      "ru": "квартира"
+     }
+    ]
+   },
+   {
+    "en": "The shop sold out of bread by noon.",
+    "ru": "К полудню в магазине закончился хлеб.",
+    "form": "past",
+    "topic": "покупки",
+    "ukus": [
+     {
+      "uk": "shop",
+      "us": "store",
+      "ru": "магазин"
+     }
+    ]
+   },
+   {
+    "en": "All the tickets have been sold.",
+    "ru": "Все билеты проданы.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "catch",
+  "base": "catch",
+  "past": [
+   "caught"
+  ],
+  "participle": [
+   "caught"
+  ],
+  "ru": "ловить, успевать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 43,
+  "freqRank": 59,
+  "examples": [
+   {
+    "en": "I caught the last train.",
+    "ru": "Я успел на последний поезд.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "My son caught a big fish.",
+    "ru": "Мой сын поймал большую рыбу.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "The thief was caught on camera.",
+    "ru": "Вора сняла камера.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "eat",
+  "base": "eat",
+  "past": [
+   "ate"
+  ],
+  "participle": [
+   "eaten"
+  ],
+  "ru": "есть",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 64,
+  "freqRank": 60,
+  "examples": [
+   {
+    "en": "We ate at a small café.",
+    "ru": "Мы поели в маленьком кафе.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "I ate too much at the party.",
+    "ru": "Я переел на вечеринке.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "Have you eaten yet?",
+    "ru": "Ты уже поел?",
+    "form": "participle",
+    "topic": "еда"
+   }
+  ]
+ },
+ {
+  "id": "teach",
+  "base": "teach",
+  "past": [
+   "taught"
+  ],
+  "participle": [
+   "taught"
+  ],
+  "ru": "учить, преподавать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 258,
+  "freqRank": 61,
+  "examples": [
+   {
+    "en": "My father taught me to drive.",
+    "ru": "Отец научил меня водить.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "She taught English for ten years.",
+    "ru": "Она десять лет преподавала английский.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "We were taught to say thank you.",
+    "ru": "Нас учили говорить спасибо.",
+    "form": "participle",
+    "topic": "учёба"
+   }
+  ]
+ },
+ {
+  "id": "fight",
+  "base": "fight",
+  "past": [
+   "fought"
+  ],
+  "participle": [
+   "fought"
+  ],
+  "ru": "бороться, драться",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 68,
+  "freqRank": 62,
+  "examples": [
+   {
+    "en": "They fought for better conditions.",
+    "ru": "Они боролись за лучшие условия.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "He fought the illness for a year.",
+    "ru": "Он год боролся с болезнью.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "The fire was fought by fifty firefighters.",
+    "ru": "Пожар тушили пятьдесят пожарных.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "drink",
+  "base": "drink",
+  "past": [
+   "drank"
+  ],
+  "participle": [
+   "drunk"
+  ],
+  "ru": "пить",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 61,
+  "freqRank": 63,
+  "examples": [
+   {
+    "en": "I drank too much coffee today.",
+    "ru": "Я сегодня выпил слишком много кофе.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "We drank local wine in Georgia.",
+    "ru": "В Грузии мы пили местное вино.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "Who has drunk all the juice?",
+    "ru": "Кто выпил весь сок?",
+    "form": "participle",
+    "topic": "еда"
+   }
+  ]
+ },
+ {
+  "id": "sleep",
+  "base": "sleep",
+  "past": [
+   "slept"
+  ],
+  "participle": [
+   "slept"
+  ],
+  "ru": "спать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 220,
+  "freqRank": 64,
+  "examples": [
+   {
+    "en": "I slept badly last night.",
+    "ru": "Я плохо спал этой ночью.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "We slept in a tent.",
+    "ru": "Мы спали в палатке.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "I haven't slept well for a week.",
+    "ru": "Я неделю плохо сплю.",
+    "form": "participle",
+    "topic": "здоровье"
+   }
+  ]
+ },
+ {
+  "id": "fly",
+  "base": "fly",
+  "past": [
+   "flew"
+  ],
+  "participle": [
+   "flown"
+  ],
+  "ru": "летать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 73,
+  "freqRank": 65,
+  "examples": [
+   {
+    "en": "We flew to Berlin on Monday.",
+    "ru": "В понедельник мы полетели в Берлин.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "The time flew by.",
+    "ru": "Время пролетело незаметно.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Have you ever flown with this airline?",
+    "ru": "Ты летал этой авиакомпанией?",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "hang",
+  "base": "hang",
+  "past": [
+   "hung",
+   "hanged"
+  ],
+  "participle": [
+   "hung",
+   "hanged"
+  ],
+  "ru": "вешать, висеть",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 94,
+  "freqRank": 66,
+  "examples": [
+   {
+    "en": "I hung my coat by the door.",
+    "ru": "Я повесил пальто у двери.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "They hung the pictures in the hall.",
+    "ru": "Они повесили картины в коридоре.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Lights have been hung along the street.",
+    "ru": "Вдоль улицы развесили гирлянды.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "shake",
+  "base": "shake",
+  "past": [
+   "shook"
+  ],
+  "participle": [
+   "shaken"
+  ],
+  "ru": "трясти, пожимать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 204,
+  "freqRank": 67,
+  "examples": [
+   {
+    "en": "We shook hands.",
+    "ru": "Мы пожали друг другу руки.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "I shook the bottle before opening it.",
+    "ru": "Я встряхнул бутылку, прежде чем открыть.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "She was shaken by the news.",
+    "ru": "Новость её потрясла.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "ride",
+  "base": "ride",
+  "past": [
+   "rode"
+  ],
+  "participle": [
+   "ridden"
+  ],
+  "ru": "ехать (верхом, на велосипеде)",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 191,
+  "freqRank": 68,
+  "examples": [
+   {
+    "en": "I rode my bike to work.",
+    "ru": "Я поехал на работу на велосипеде.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "We rode camels in the desert.",
+    "ru": "В пустыне мы катались на верблюдах.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "Have you ever ridden a horse?",
+    "ru": "Ты когда-нибудь ездил верхом?",
+    "form": "participle",
+    "topic": "спорт и отдых"
+   }
+  ]
+ },
+ {
+  "id": "show",
+  "base": "show",
+  "past": [
+   "showed"
+  ],
+  "participle": [
+   "shown"
+  ],
+  "ru": "показывать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 211,
+  "freqRank": 69,
+  "examples": [
+   {
+    "en": "She showed me the new system.",
+    "ru": "Она показала мне новую систему.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The guide showed us the old town.",
+    "ru": "Гид показал нам старый город.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "The film is shown every evening.",
+    "ru": "Фильм показывают каждый вечер.",
+    "form": "participle",
+    "topic": "город",
+    "ukus": [
+     {
+      "uk": "film",
+      "us": "movie",
+      "ru": "фильм"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hit",
+  "base": "hit",
+  "past": [
+   "hit"
+  ],
+  "participle": [
+   "hit"
+  ],
+  "ru": "ударять",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 100,
+  "freqRank": 70,
+  "examples": [
+   {
+    "en": "The storm hit the coast.",
+    "ru": "Шторм обрушился на побережье.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "I hit my head on the door.",
+    "ru": "Я ударился головой о дверь.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "The town was hit by floods.",
+    "ru": "Город пострадал от наводнения.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "cost",
+  "base": "cost",
+  "past": [
+   "cost"
+  ],
+  "participle": [
+   "cost"
+  ],
+  "ru": "стоить",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 49,
+  "freqRank": 71,
+  "examples": [
+   {
+    "en": "The repair cost a lot.",
+    "ru": "Ремонт стоил дорого.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The tickets cost fifty euros.",
+    "ru": "Билеты стоили пятьдесят евро.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "The delay has cost us a client.",
+    "ru": "Задержка стоила нам клиента.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "shut",
+  "base": "shut",
+  "past": [
+   "shut"
+  ],
+  "participle": [
+   "shut"
+  ],
+  "ru": "закрывать",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 215,
+  "freqRank": 72,
+  "examples": [
+   {
+    "en": "They shut the shop early.",
+    "ru": "Они рано закрыли магазин.",
+    "form": "past",
+    "topic": "покупки",
+    "ukus": [
+     {
+      "uk": "shop",
+      "us": "store",
+      "ru": "магазин"
+     }
+    ]
+   },
+   {
+    "en": "She shut the window because of the noise.",
+    "ru": "Она закрыла окно из-за шума.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The museum has been shut for repairs.",
+    "ru": "Музей закрыт на ремонт.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "hurt",
+  "base": "hurt",
+  "past": [
+   "hurt"
+  ],
+  "participle": [
+   "hurt"
+  ],
+  "ru": "причинять боль, ушибить",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 102,
+  "freqRank": 73,
+  "examples": [
+   {
+    "en": "I hurt my back at the gym.",
+    "ru": "Я потянул спину в спортзале.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "His words hurt me.",
+    "ru": "Его слова меня задели.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "Nobody was hurt in the accident.",
+    "ru": "В аварии никто не пострадал.",
+    "form": "participle",
+    "topic": "здоровье"
+   }
+  ]
+ },
+ {
+  "id": "spread",
+  "base": "spread",
+  "past": [
+   "spread"
+  ],
+  "participle": [
+   "spread"
+  ],
+  "ru": "распространять(ся)",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 238,
+  "freqRank": 74,
+  "examples": [
+   {
+    "en": "The news spread quickly.",
+    "ru": "Новость быстро разлетелась.",
+    "form": "past",
+    "topic": "город"
+   },
+   {
+    "en": "I spread butter on the toast.",
+    "ru": "Я намазал тост маслом.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "The flu has spread across the city.",
+    "ru": "Грипп распространился по городу.",
+    "form": "participle",
+    "topic": "здоровье"
+   }
+  ]
+ },
+ {
+  "id": "quit",
+  "base": "quit",
+  "past": [
+   "quit",
+   "quitted"
+  ],
+  "participle": [
+   "quit",
+   "quitted"
+  ],
+  "ru": "бросать, увольняться",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 173,
+  "freqRank": 75,
+  "examples": [
+   {
+    "en": "He quit his job.",
+    "ru": "Он уволился с работы.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "I quit smoking last year.",
+    "ru": "В прошлом году я бросил курить.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "Have you quit the gym already?",
+    "ru": "Ты уже бросил спортзал?",
+    "form": "participle",
+    "topic": "спорт и отдых"
+   }
+  ],
+  "usNote": "quitted — устаревшая британская форма. Сегодня и в Британии, и в США говорят quit — quit."
+ },
+ {
+  "id": "bet",
+  "base": "bet",
+  "past": [
+   "bet",
+   "betted"
+  ],
+  "participle": [
+   "bet",
+   "betted"
+  ],
+  "ru": "ставить, держать пари",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 22,
+  "freqRank": 76,
+  "examples": [
+   {
+    "en": "He bet everything on the new idea.",
+    "ru": "Он поставил всё на новую идею.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "I bet you ten dollars he would be late.",
+    "ru": "Я поспорил с тобой на десять долларов, что он опоздает.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "He has bet on the wrong horse again.",
+    "ru": "Он опять поставил не на ту лошадь.",
+    "form": "participle",
+    "topic": "деньги"
+   }
+  ]
+ },
+ {
+  "id": "burst",
+  "base": "burst",
+  "past": [
+   "burst"
+  ],
+  "participle": [
+   "burst"
+  ],
+  "ru": "лопаться",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 37,
+  "freqRank": 77,
+  "examples": [
+   {
+    "en": "A pipe burst in the kitchen.",
+    "ru": "На кухне лопнула труба.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "She burst into tears.",
+    "ru": "Она расплакалась.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The balloon has burst.",
+    "ru": "Шарик лопнул.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "upset",
+  "base": "upset",
+  "past": [
+   "upset"
+  ],
+  "participle": [
+   "upset"
+  ],
+  "ru": "расстраивать",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 281,
+  "freqRank": 78,
+  "examples": [
+   {
+    "en": "The news upset her.",
+    "ru": "Новость её расстроила.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The fish upset my stomach.",
+    "ru": "От рыбы у меня расстроился желудок.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "The boss was upset about the delay.",
+    "ru": "Начальник был расстроен из-за задержки.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "split",
+  "base": "split",
+  "past": [
+   "split"
+  ],
+  "participle": [
+   "split"
+  ],
+  "ru": "делить",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 235,
+  "freqRank": 79,
+  "examples": [
+   {
+    "en": "We split the bill.",
+    "ru": "Мы разделили счёт.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "They split up after five years.",
+    "ru": "Они расстались через пять лет.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The class was split into two groups.",
+    "ru": "Класс разделили на две группы.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "forecast",
+  "base": "forecast",
+  "past": [
+   "forecast",
+   "forecasted"
+  ],
+  "participle": [
+   "forecast",
+   "forecasted"
+  ],
+  "ru": "прогнозировать",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 76,
+  "freqRank": 81,
+  "examples": [
+   {
+    "en": "They forecast rain for the weekend.",
+    "ru": "На выходные обещали дождь.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "The experts forecast a rise in prices.",
+    "ru": "Эксперты спрогнозировали рост цен.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Snow has been forecast for tomorrow.",
+    "ru": "На завтра обещают снег.",
+    "form": "participle",
+    "topic": "природа и погода"
+   }
+  ]
+ },
+ {
+  "id": "broadcast",
+  "base": "broadcast",
+  "past": [
+   "broadcast"
+  ],
+  "participle": [
+   "broadcast"
+  ],
+  "ru": "транслировать",
+  "group": "AAA",
+  "tier": "core",
+  "sourceNo": 33,
+  "freqRank": 82,
+  "examples": [
+   {
+    "en": "The match was broadcast live.",
+    "ru": "Матч транслировали в прямом эфире.",
+    "form": "participle",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "They broadcast the match live yesterday.",
+    "ru": "Вчера матч транслировали в прямом эфире.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The concert will be broadcast online.",
+    "ru": "Концерт будут транслировать онлайн.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "feed",
+  "base": "feed",
+  "past": [
+   "fed"
+  ],
+  "participle": [
+   "fed"
+  ],
+  "ru": "кормить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 66,
+  "freqRank": 83,
+  "examples": [
+   {
+    "en": "Have you fed the cat?",
+    "ru": "Ты покормил кошку?",
+    "form": "participle",
+    "topic": "дом"
+   },
+   {
+    "en": "We fed the ducks in the park.",
+    "ru": "Мы покормили уток в парке.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "The baby has just been fed.",
+    "ru": "Малыша только что покормили.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "lend",
+  "base": "lend",
+  "past": [
+   "lent"
+  ],
+  "participle": [
+   "lent"
+  ],
+  "ru": "давать взаймы",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 120,
+  "freqRank": 84,
+  "examples": [
+   {
+    "en": "I lent him some money.",
+    "ru": "Я одолжил ему денег.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "She lent me her notes.",
+    "ru": "Она дала мне свои конспекты.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "The car was lent to us for the weekend.",
+    "ru": "Нам одолжили машину на выходные.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "bend",
+  "base": "bend",
+  "past": [
+   "bent"
+  ],
+  "participle": [
+   "bent",
+   "bended"
+  ],
+  "ru": "гнуть, наклоняться",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 15,
+  "freqRank": 85,
+  "examples": [
+   {
+    "en": "He bent down to pick it up.",
+    "ru": "Он нагнулся, чтобы это поднять.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "I bent my knee and felt pain.",
+    "ru": "Я согнул колено и почувствовал боль.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "The fork is bent.",
+    "ru": "Вилка погнута.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "light",
+  "base": "light",
+  "past": [
+   "lit",
+   "lighted"
+  ],
+  "participle": [
+   "lit",
+   "lighted"
+  ],
+  "ru": "зажигать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 123,
+  "freqRank": 86,
+  "examples": [
+   {
+    "en": "We lit a fire.",
+    "ru": "Мы развели костёр.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "We lit candles on the cake.",
+    "ru": "Мы зажгли свечи на торте.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "The square is lit at night.",
+    "ru": "Площадь освещена ночью.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "shoot",
+  "base": "shoot",
+  "past": [
+   "shot"
+  ],
+  "participle": [
+   "shot"
+  ],
+  "ru": "стрелять, снимать (видео)",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 210,
+  "freqRank": 87,
+  "examples": [
+   {
+    "en": "They shot the video in one day.",
+    "ru": "Они сняли видео за один день.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "He shot a great goal.",
+    "ru": "Он забил отличный гол.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "The film was shot in Prague.",
+    "ru": "Фильм снимали в Праге.",
+    "form": "participle",
+    "topic": "город",
+    "ukus": [
+     {
+      "uk": "film",
+      "us": "movie",
+      "ru": "фильм"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dig",
+  "base": "dig",
+  "past": [
+   "dug"
+  ],
+  "participle": [
+   "dug"
+  ],
+  "ru": "копать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 56,
+  "freqRank": 88,
+  "examples": [
+   {
+    "en": "We dug a hole for the tree.",
+    "ru": "Мы выкопали яму для дерева.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The dog dug a hole in the garden.",
+    "ru": "Собака выкопала яму в саду.",
+    "form": "past",
+    "topic": "природа и погода",
+    "ukus": [
+     {
+      "uk": "garden",
+      "us": "yard",
+      "ru": "сад, двор у дома"
+     }
+    ]
+   },
+   {
+    "en": "The road has been dug up again.",
+    "ru": "Дорогу опять раскопали.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "stick",
+  "base": "stick",
+  "past": [
+   "stuck"
+  ],
+  "participle": [
+   "stuck"
+  ],
+  "ru": "приклеивать, застревать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 243,
+  "freqRank": 89,
+  "examples": [
+   {
+    "en": "I got stuck in traffic.",
+    "ru": "Я застрял в пробке.",
+    "form": "participle",
+    "topic": "город"
+   },
+   {
+    "en": "I stuck a note on the fridge.",
+    "ru": "Я приклеил записку на холодильник.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "The door has stuck again.",
+    "ru": "Дверь опять заклинило.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "sweep",
+  "base": "sweep",
+  "past": [
+   "swept"
+  ],
+  "participle": [
+   "swept"
+  ],
+  "ru": "подметать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 253,
+  "freqRank": 90,
+  "examples": [
+   {
+    "en": "I swept the floor.",
+    "ru": "Я подмёл пол.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The storm swept across the country.",
+    "ru": "Буря пронеслась по стране.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "The streets are swept every morning.",
+    "ru": "Улицы подметают каждое утро.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "weep",
+  "base": "weep",
+  "past": [
+   "wept"
+  ],
+  "participle": [
+   "wept"
+  ],
+  "ru": "плакать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 287,
+  "freqRank": 91,
+  "examples": [
+   {
+    "en": "She wept at the wedding.",
+    "ru": "Она плакала на свадьбе.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The crowd wept at the funeral.",
+    "ru": "На похоронах люди плакали.",
+    "form": "past",
+    "topic": "город"
+   },
+   {
+    "en": "She has wept over that letter many times.",
+    "ru": "Она не раз плакала над этим письмом.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "bleed",
+  "base": "bleed",
+  "past": [
+   "bled"
+  ],
+  "participle": [
+   "bled"
+  ],
+  "ru": "кровоточить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 27,
+  "freqRank": 92,
+  "examples": [
+   {
+    "en": "My finger bled for ages.",
+    "ru": "Палец долго кровоточил.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "His nose bled after the match.",
+    "ru": "После матча у него пошла кровь из носа.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "The cut has bled through the bandage.",
+    "ru": "Порез кровоточил сквозь повязку.",
+    "form": "participle",
+    "topic": "здоровье"
+   }
+  ]
+ },
+ {
+  "id": "kneel",
+  "base": "kneel",
+  "past": [
+   "knelt",
+   "kneeled"
+  ],
+  "participle": [
+   "knelt",
+   "kneeled"
+  ],
+  "ru": "вставать на колени",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 110,
+  "freqRank": 93,
+  "examples": [
+   {
+    "en": "He knelt to tie his shoe.",
+    "ru": "Он опустился на колено, чтобы завязать шнурок.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "He knelt and proposed to her.",
+    "ru": "Он встал на колено и сделал ей предложение.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "I have knelt on the floor all day laying tiles.",
+    "ru": "Я весь день стоял на коленях, укладывая плитку.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ],
+  "us": {
+   "past": [
+    "kneeled"
+   ],
+   "participle": [
+    "kneeled"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, knelt и kneeled, в США почти всегда kneeled. В британском тексте knelt звучит естественнее.",
+  "usExample": {
+   "en": "He kneeled down.",
+   "ru": "Он встал на колени."
+  }
+ },
+ {
+  "id": "flee",
+  "base": "flee",
+  "past": [
+   "fled"
+  ],
+  "participle": [
+   "fled"
+  ],
+  "ru": "бежать, спасаться",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 70,
+  "freqRank": 94,
+  "examples": [
+   {
+    "en": "They fled the city.",
+    "ru": "Они бежали из города.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "We fled the rain into a café.",
+    "ru": "Мы спрятались от дождя в кафе.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "Thousands have fled the war.",
+    "ru": "Тысячи людей бежали от войны.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "lay",
+  "base": "lay",
+  "past": [
+   "laid"
+  ],
+  "participle": [
+   "laid"
+  ],
+  "ru": "класть, накрывать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 114,
+  "freqRank": 95,
+  "note": "не путать с lie — lay — lain (лежать)",
+  "examples": [
+   {
+    "en": "She laid the table.",
+    "ru": "Она накрыла на стол.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "She laid the papers on the desk.",
+    "ru": "Она разложила бумаги на столе.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The new carpet has been laid.",
+    "ru": "Новый ковёр уже постелили.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "strike",
+  "base": "strike",
+  "past": [
+   "struck"
+  ],
+  "participle": [
+   "struck"
+  ],
+  "ru": "ударять, поражать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 248,
+  "freqRank": 96,
+  "examples": [
+   {
+    "en": "I was struck by the view.",
+    "ru": "Меня поразил вид.",
+    "form": "participle",
+    "topic": "путешествия"
+   },
+   {
+    "en": "Lightning struck the old tree.",
+    "ru": "Молния ударила в старое дерево.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "A deal was struck after long talks.",
+    "ru": "После долгих переговоров заключили сделку.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "shine",
+  "base": "shine",
+  "past": [
+   "shone",
+   "shined"
+  ],
+  "participle": [
+   "shone",
+   "shined"
+  ],
+  "ru": "светить, сиять",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 208,
+  "freqRank": 97,
+  "examples": [
+   {
+    "en": "The sun shone all week.",
+    "ru": "Солнце светило всю неделю.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "Her eyes shone with joy.",
+    "ru": "Её глаза сияли от радости.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The sun has shone all day.",
+    "ru": "Солнце светило весь день.",
+    "form": "participle",
+    "topic": "природа и погода"
+   }
+  ]
+ },
+ {
+  "id": "slide",
+  "base": "slide",
+  "past": [
+   "slid"
+  ],
+  "participle": [
+   "slid"
+  ],
+  "ru": "скользить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 221,
+  "freqRank": 98,
+  "examples": [
+   {
+    "en": "The car slid on the ice.",
+    "ru": "Машину занесло на льду.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "The price slid to a new low.",
+    "ru": "Цена опустилась до нового минимума.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "The kids have slid down the hill all afternoon.",
+    "ru": "Дети весь день катались с горки.",
+    "form": "participle",
+    "topic": "спорт и отдых"
+   }
+  ]
+ },
+ {
+  "id": "swing",
+  "base": "swing",
+  "past": [
+   "swung"
+  ],
+  "participle": [
+   "swung"
+  ],
+  "ru": "качаться, раскачивать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 256,
+  "freqRank": 99,
+  "examples": [
+   {
+    "en": "The door swung open.",
+    "ru": "Дверь распахнулась.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The children swung in the park.",
+    "ru": "Дети качались на качелях в парке.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "Her mood has swung again.",
+    "ru": "У неё опять переменилось настроение.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "sting",
+  "base": "sting",
+  "past": [
+   "stung"
+  ],
+  "participle": [
+   "stung"
+  ],
+  "ru": "жалить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 244,
+  "freqRank": 100,
+  "examples": [
+   {
+    "en": "A bee stung me.",
+    "ru": "Меня ужалила пчела.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "His words stung me.",
+    "ru": "Его слова меня задели.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "I have been stung by a jellyfish.",
+    "ru": "Меня ужалила медуза.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "mislead",
+  "base": "mislead",
+  "past": [
+   "misled"
+  ],
+  "participle": [
+   "misled"
+  ],
+  "ru": "вводить в заблуждение",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 135,
+  "freqRank": 101,
+  "examples": [
+   {
+    "en": "The advert misled customers.",
+    "ru": "Реклама ввела покупателей в заблуждение.",
+    "form": "past",
+    "topic": "покупки"
+   },
+   {
+    "en": "The map misled us.",
+    "ru": "Карта сбила нас с толку.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "I was misled by his friendly smile.",
+    "ru": "Меня обманула его дружелюбная улыбка.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "misunderstand",
+  "base": "misunderstand",
+  "past": [
+   "misunderstood"
+  ],
+  "participle": [
+   "misunderstood"
+  ],
+  "ru": "неправильно понять",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 140,
+  "freqRank": 102,
+  "examples": [
+   {
+    "en": "I misunderstood the task.",
+    "ru": "Я неправильно понял задачу.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "She misunderstood my joke.",
+    "ru": "Она не поняла моей шутки.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The question was misunderstood by most students.",
+    "ru": "Большинство студентов неправильно поняли вопрос.",
+    "form": "participle",
+    "topic": "учёба"
+   }
+  ]
+ },
+ {
+  "id": "dream",
+  "base": "dream",
+  "past": [
+   "dreamt",
+   "dreamed"
+  ],
+  "participle": [
+   "dreamt",
+   "dreamed"
+  ],
+  "ru": "мечтать, видеть сон",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 60,
+  "freqRank": 103,
+  "examples": [
+   {
+    "en": "I dreamt about the sea.",
+    "ru": "Мне снилось море.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "I dreamt of becoming a pilot.",
+    "ru": "Я мечтал стать пилотом.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "I have always dreamt of seeing Japan.",
+    "ru": "Я всегда мечтал увидеть Японию.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ],
+  "us": {
+   "past": [
+    "dreamed"
+   ],
+   "participle": [
+    "dreamed"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, dreamt и dreamed, в США почти всегда dreamed. В британском тексте dreamt звучит естественнее.",
+  "usExample": {
+   "en": "I dreamed about you last night.",
+   "ru": "Ты мне снился прошлой ночью."
+  }
+ },
+ {
+  "id": "learn",
+  "base": "learn",
+  "past": [
+   "learnt",
+   "learned"
+  ],
+  "participle": [
+   "learnt",
+   "learned"
+  ],
+  "ru": "учить, узнавать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 118,
+  "freqRank": 104,
+  "note": null,
+  "examples": [
+   {
+    "en": "I learnt a lot at that job.",
+    "ru": "Я многому научился на той работе.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "We learnt a few words of Greek.",
+    "ru": "Мы выучили несколько слов по-гречески.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "I have learnt how to cook rice properly.",
+    "ru": "Я научился правильно варить рис.",
+    "form": "participle",
+    "topic": "учёба"
+   }
+  ],
+  "us": {
+   "past": [
+    "learned"
+   ],
+   "participle": [
+    "learned"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, learnt и learned, в США почти всегда learned. В британском тексте learnt звучит естественнее.",
+  "usExample": {
+   "en": "I learned a lot on that course.",
+   "ru": "Я многому научился на том курсе."
+  }
+ },
+ {
+  "id": "burn",
+  "base": "burn",
+  "past": [
+   "burnt",
+   "burned"
+  ],
+  "participle": [
+   "burnt",
+   "burned"
+  ],
+  "ru": "гореть, жечь",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 36,
+  "freqRank": 105,
+  "examples": [
+   {
+    "en": "I burnt the toast.",
+    "ru": "Я сжёг тост.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "I burnt my shoulders on the beach.",
+    "ru": "Я обгорел на пляже.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "The old factory was burnt down.",
+    "ru": "Старая фабрика сгорела дотла.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ],
+  "us": {
+   "past": [
+    "burned"
+   ],
+   "participle": [
+    "burned"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, burnt и burned, в США почти всегда burned. В британском тексте burnt звучит естественнее.",
+  "usExample": {
+   "en": "I burned my hand.",
+   "ru": "Я обжёг руку."
+  }
+ },
+ {
+  "id": "smell",
+  "base": "smell",
+  "past": [
+   "smelt",
+   "smelled"
+  ],
+  "participle": [
+   "smelt",
+   "smelled"
+  ],
+  "ru": "пахнуть, нюхать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 225,
+  "freqRank": 106,
+  "note": "добавлен вариант smelled",
+  "examples": [
+   {
+    "en": "The kitchen smelt of coffee.",
+    "ru": "На кухне пахло кофе.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "The flat smelt of fresh paint.",
+    "ru": "В квартире пахло свежей краской.",
+    "form": "past",
+    "topic": "дом",
+    "ukus": [
+     {
+      "uk": "flat",
+      "us": "apartment",
+      "ru": "квартира"
+     }
+    ]
+   },
+   {
+    "en": "I have never smelt such strong coffee.",
+    "ru": "Я никогда не чувствовал такого крепкого запаха кофе.",
+    "form": "participle",
+    "topic": "еда"
+   }
+  ],
+  "us": {
+   "past": [
+    "smelled"
+   ],
+   "participle": [
+    "smelled"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, smelt и smelled, в США почти всегда smelled. В британском тексте smelt звучит естественнее.",
+  "usExample": {
+   "en": "The kitchen smelled of coffee.",
+   "ru": "На кухне пахло кофе."
+  }
+ },
+ {
+  "id": "spell",
+  "base": "spell",
+  "past": [
+   "spelt",
+   "spelled"
+  ],
+  "participle": [
+   "spelt",
+   "spelled"
+  ],
+  "ru": "писать по буквам",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 230,
+  "freqRank": 107,
+  "note": "добавлен вариант spelled",
+  "examples": [
+   {
+    "en": "You spelt my name wrong.",
+    "ru": "Ты неправильно написал моё имя.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "He spelt the address wrong.",
+    "ru": "Он неправильно написал адрес.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The word is spelt differently in America.",
+    "ru": "В Америке это слово пишется иначе.",
+    "form": "participle",
+    "topic": "учёба"
+   }
+  ],
+  "us": {
+   "past": [
+    "spelled"
+   ],
+   "participle": [
+    "spelled"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, spelt и spelled, в США почти всегда spelled. В британском тексте spelt звучит естественнее.",
+  "usExample": {
+   "en": "You spelled my name wrong.",
+   "ru": "Вы неправильно написали моё имя."
+  }
+ },
+ {
+  "id": "spill",
+  "base": "spill",
+  "past": [
+   "spilt",
+   "spilled"
+  ],
+  "participle": [
+   "spilt",
+   "spilled"
+  ],
+  "ru": "проливать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 232,
+  "freqRank": 108,
+  "note": "добавлен вариант spilled",
+  "examples": [
+   {
+    "en": "I spilt coffee on my laptop.",
+    "ru": "Я пролил кофе на ноутбук.",
+    "form": "past",
+    "topic": "техника"
+   },
+   {
+    "en": "The waiter spilt soup on my shirt.",
+    "ru": "Официант пролил суп мне на рубашку.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "Juice has been spilt all over the carpet.",
+    "ru": "Весь ковёр залит соком.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ],
+  "us": {
+   "past": [
+    "spilled"
+   ],
+   "participle": [
+    "spilled"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, spilt и spilled, в США почти всегда spilled. В британском тексте spilt звучит естественнее.",
+  "usExample": {
+   "en": "She spilled her tea.",
+   "ru": "Она пролила чай."
+  }
+ },
+ {
+  "id": "spoil",
+  "base": "spoil",
+  "past": [
+   "spoilt",
+   "spoiled"
+  ],
+  "participle": [
+   "spoilt",
+   "spoiled"
+  ],
+  "ru": "портить",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": 236,
+  "freqRank": 109,
+  "examples": [
+   {
+    "en": "The rain spoilt our picnic.",
+    "ru": "Дождь испортил нам пикник.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "They spoilt their grandchildren.",
+    "ru": "Они баловали внуков.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The milk has spoilt.",
+    "ru": "Молоко прокисло.",
+    "form": "participle",
+    "topic": "еда"
+   }
+  ],
+  "us": {
+   "past": [
+    "spoiled"
+   ],
+   "participle": [
+    "spoiled"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, spoilt и spoiled, в США почти всегда spoiled. В британском тексте spoilt звучит естественнее.",
+  "usExample": {
+   "en": "The rain spoiled our picnic.",
+   "ru": "Дождь испортил наш пикник."
+  }
+ },
+ {
+  "id": "overcome",
+  "base": "overcome",
+  "past": [
+   "overcame"
+  ],
+  "participle": [
+   "overcome"
+  ],
+  "ru": "преодолевать",
+  "group": "ABA",
+  "tier": "core",
+  "sourceNo": 151,
+  "freqRank": 110,
+  "examples": [
+   {
+    "en": "She overcame her fear of flying.",
+    "ru": "Она преодолела страх полётов.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "We overcame many problems at the start.",
+    "ru": "В начале мы преодолели много проблем.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "He was overcome by emotion.",
+    "ru": "Его переполняли чувства.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "beat",
+  "base": "beat",
+  "past": [
+   "beat"
+  ],
+  "participle": [
+   "beaten"
+  ],
+  "ru": "бить, побеждать",
+  "group": "AAB",
+  "tier": "core",
+  "sourceNo": 8,
+  "freqRank": 111,
+  "examples": [
+   {
+    "en": "We beat our sales record.",
+    "ru": "Мы побили рекорд продаж.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "My sister beat me at chess.",
+    "ru": "Сестра обыграла меня в шахматы.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "Add the eggs, beaten with sugar.",
+    "ru": "Добавьте яйца, взбитые с сахаром.",
+    "form": "participle",
+    "topic": "еда"
+   }
+  ]
+ },
+ {
+  "id": "hide",
+  "base": "hide",
+  "past": [
+   "hid"
+  ],
+  "participle": [
+   "hidden"
+  ],
+  "ru": "прятать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 99,
+  "freqRank": 112,
+  "examples": [
+   {
+    "en": "Where have you hidden the keys?",
+    "ru": "Куда ты спрятал ключи?",
+    "form": "participle",
+    "topic": "дом"
+   },
+   {
+    "en": "She hid the present under the bed.",
+    "ru": "Она спрятала подарок под кроватью.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The hotel is hidden in the forest.",
+    "ru": "Отель спрятан в лесу.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "bite",
+  "base": "bite",
+  "past": [
+   "bit"
+  ],
+  "participle": [
+   "bitten"
+  ],
+  "ru": "кусать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 26,
+  "freqRank": 113,
+  "note": "в источнике V3 также bit — устаревший вариант, оставлен только bitten",
+  "examples": [
+   {
+    "en": "The dog bit the postman.",
+    "ru": "Собака укусила почтальона.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "I bit my tongue.",
+    "ru": "Я прикусил язык.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "I have been bitten by mosquitoes all night.",
+    "ru": "Меня всю ночь кусали комары.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "freeze",
+  "base": "freeze",
+  "past": [
+   "froze"
+  ],
+  "participle": [
+   "frozen"
+  ],
+  "ru": "замерзать, замораживать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 83,
+  "freqRank": 114,
+  "examples": [
+   {
+    "en": "The lake froze last night.",
+    "ru": "Ночью озеро замёрзло.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "My laptop froze during the call.",
+    "ru": "Ноутбук завис во время звонка.",
+    "form": "past",
+    "topic": "техника"
+   },
+   {
+    "en": "The meat has been frozen.",
+    "ru": "Мясо заморожено.",
+    "form": "participle",
+    "topic": "еда"
+   }
+  ]
+ },
+ {
+  "id": "forgive",
+  "base": "forgive",
+  "past": [
+   "forgave"
+  ],
+  "participle": [
+   "forgiven"
+  ],
+  "ru": "прощать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 80,
+  "freqRank": 115,
+  "examples": [
+   {
+    "en": "She forgave him.",
+    "ru": "Она его простила.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The client forgave our mistake.",
+    "ru": "Клиент простил нам ошибку.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "You are forgiven.",
+    "ru": "Я тебя прощаю.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "tear",
+  "base": "tear",
+  "past": [
+   "tore"
+  ],
+  "participle": [
+   "torn"
+  ],
+  "ru": "рвать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 259,
+  "freqRank": 116,
+  "examples": [
+   {
+    "en": "I tore my jeans.",
+    "ru": "Я порвал джинсы.",
+    "form": "past",
+    "topic": "покупки"
+   },
+   {
+    "en": "He tore up the old contract.",
+    "ru": "Он порвал старый договор.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The wallpaper has been torn off.",
+    "ru": "Старые обои содрали.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "steal",
+  "base": "steal",
+  "past": [
+   "stole"
+  ],
+  "participle": [
+   "stolen"
+  ],
+  "ru": "красть",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 242,
+  "freqRank": 117,
+  "examples": [
+   {
+    "en": "Someone stole my bike.",
+    "ru": "Кто-то украл мой велосипед.",
+    "form": "past",
+    "topic": "город"
+   },
+   {
+    "en": "A pickpocket stole my phone on the metro.",
+    "ru": "В метро карманник украл у меня телефон.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "My password has been stolen.",
+    "ru": "Мой пароль украли.",
+    "form": "participle",
+    "topic": "техника"
+   }
+  ]
+ },
+ {
+  "id": "swim",
+  "base": "swim",
+  "past": [
+   "swam"
+  ],
+  "participle": [
+   "swum"
+  ],
+  "ru": "плавать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 255,
+  "freqRank": 118,
+  "examples": [
+   {
+    "en": "We swam in the sea every day.",
+    "ru": "Мы каждый день плавали в море.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "I swam a kilometre in the pool.",
+    "ru": "Я проплыл километр в бассейне.",
+    "form": "past",
+    "topic": "спорт и отдых",
+    "ukus": [
+     {
+      "uk": "kilometre",
+      "us": "kilometer",
+      "ru": "написание: -re в Британии, -er в США"
+     }
+    ]
+   },
+   {
+    "en": "Have you ever swum in a lake?",
+    "ru": "Ты когда-нибудь купался в озере?",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "sing",
+  "base": "sing",
+  "past": [
+   "sang"
+  ],
+  "participle": [
+   "sung"
+  ],
+  "ru": "петь",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 216,
+  "freqRank": 119,
+  "examples": [
+   {
+    "en": "She sang at the party.",
+    "ru": "Она пела на вечеринке.",
+    "form": "past",
+    "topic": "спорт и отдых"
+   },
+   {
+    "en": "We sang songs by the fire.",
+    "ru": "Мы пели песни у костра.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The anthem was sung before the match.",
+    "ru": "Перед матчем исполнили гимн.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "ring",
+  "base": "ring",
+  "past": [
+   "rang"
+  ],
+  "participle": [
+   "rung"
+  ],
+  "ru": "звонить",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 192,
+  "freqRank": 120,
+  "examples": [
+   {
+    "en": "The phone rang twice.",
+    "ru": "Телефон прозвонил дважды.",
+    "form": "past",
+    "topic": "техника"
+   },
+   {
+    "en": "My boss rang me at midnight.",
+    "ru": "Начальник позвонил мне в полночь.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Have you rung your mum?",
+    "ru": "Ты позвонил маме?",
+    "form": "participle",
+    "topic": "дом",
+    "ukus": [
+     {
+      "uk": "mum",
+      "us": "mom",
+      "ru": "мама"
+     },
+     {
+      "uk": "rung",
+      "us": "called",
+      "ru": "позвонить: в Британии ring, в США call"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wake",
+  "base": "wake",
+  "past": [
+   "woke",
+   "waked"
+  ],
+  "participle": [
+   "woken",
+   "waked"
+  ],
+  "ru": "просыпаться, будить",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 282,
+  "freqRank": 121,
+  "examples": [
+   {
+    "en": "I woke up at five.",
+    "ru": "Я проснулся в пять.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "The birds woke us at dawn.",
+    "ru": "Птицы разбудили нас на рассвете.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "I have been woken by the neighbours again.",
+    "ru": "Меня опять разбудили соседи.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "sink",
+  "base": "sink",
+  "past": [
+   "sank"
+  ],
+  "participle": [
+   "sunk"
+  ],
+  "ru": "тонуть",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 217,
+  "freqRank": 122,
+  "examples": [
+   {
+    "en": "The boat sank.",
+    "ru": "Лодка затонула.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "My heart sank when I saw the bill.",
+    "ru": "У меня упало сердце, когда я увидел счёт.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "The old ship has sunk near the coast.",
+    "ru": "Старый корабль затонул у берега.",
+    "form": "participle",
+    "topic": "путешествия"
+   }
+  ]
+ },
+ {
+  "id": "shrink",
+  "base": "shrink",
+  "past": [
+   "shrank",
+   "shrunk"
+  ],
+  "participle": [
+   "shrunk"
+  ],
+  "ru": "садиться (о ткани), сокращаться",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 213,
+  "freqRank": 123,
+  "examples": [
+   {
+    "en": "My sweater shrank in the wash.",
+    "ru": "Свитер сел после стирки.",
+    "form": "past",
+    "topic": "покупки"
+   },
+   {
+    "en": "The company shrank to ten people.",
+    "ru": "Компания сократилась до десяти человек.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "Our savings have shrunk.",
+    "ru": "Наши сбережения уменьшились.",
+    "form": "participle",
+    "topic": "деньги"
+   }
+  ]
+ },
+ {
+  "id": "blow",
+  "base": "blow",
+  "past": [
+   "blew"
+  ],
+  "participle": [
+   "blown"
+  ],
+  "ru": "дуть",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 29,
+  "freqRank": 124,
+  "note": "blowed из источника — просторечие, убран",
+  "examples": [
+   {
+    "en": "The wind blew all night.",
+    "ru": "Ветер дул всю ночь.",
+    "form": "past",
+    "topic": "природа и погода"
+   },
+   {
+    "en": "She blew out the candles.",
+    "ru": "Она задула свечи.",
+    "form": "past",
+    "topic": "еда"
+   },
+   {
+    "en": "The roof was blown off in the storm.",
+    "ru": "Крышу сорвало во время бури.",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ]
+ },
+ {
+  "id": "swear",
+  "base": "swear",
+  "past": [
+   "swore"
+  ],
+  "participle": [
+   "sworn"
+  ],
+  "ru": "клясться, ругаться",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 252,
+  "freqRank": 125,
+  "examples": [
+   {
+    "en": "He swore he would be on time.",
+    "ru": "Он поклялся, что придёт вовремя.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "The new mayor swore an oath.",
+    "ru": "Новый мэр принёс присягу.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "I have sworn never to go back there.",
+    "ru": "Я поклялся никогда туда не возвращаться.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "withdraw",
+  "base": "withdraw",
+  "past": [
+   "withdrew"
+  ],
+  "participle": [
+   "withdrawn"
+  ],
+  "ru": "снимать (деньги), отзывать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 291,
+  "freqRank": 126,
+  "examples": [
+   {
+    "en": "I withdrew some cash.",
+    "ru": "Я снял наличные.",
+    "form": "past",
+    "topic": "деньги"
+   },
+   {
+    "en": "He withdrew his application.",
+    "ru": "Он отозвал своё заявление.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "The product has been withdrawn from sale.",
+    "ru": "Товар сняли с продажи.",
+    "form": "participle",
+    "topic": "покупки"
+   }
+  ]
+ },
+ {
+  "id": "arise",
+  "base": "arise",
+  "past": [
+   "arose"
+  ],
+  "participle": [
+   "arisen"
+  ],
+  "ru": "возникать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 2,
+  "freqRank": 127,
+  "examples": [
+   {
+    "en": "A problem arose.",
+    "ru": "Возникла проблема.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Some difficulties arose at the border.",
+    "ru": "На границе возникли трудности.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "A new question has arisen.",
+    "ru": "Возник новый вопрос.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "forbid",
+  "base": "forbid",
+  "past": [
+   "forbade",
+   "forbad"
+  ],
+  "participle": [
+   "forbidden"
+  ],
+  "ru": "запрещать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 75,
+  "freqRank": 128,
+  "examples": [
+   {
+    "en": "Smoking is forbidden here.",
+    "ru": "Курить здесь запрещено.",
+    "form": "participle",
+    "topic": "город"
+   },
+   {
+    "en": "My parents forbade me to go out.",
+    "ru": "Родители запретили мне выходить из дома.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "Parking is forbidden here.",
+    "ru": "Парковка здесь запрещена.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "bear",
+  "base": "bear",
+  "past": [
+   "bore"
+  ],
+  "participle": [
+   "borne",
+   "born"
+  ],
+  "ru": "выносить, рождать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 7,
+  "freqRank": 129,
+  "note": "born — только «родиться»",
+  "examples": [
+   {
+    "en": "I was born in Kazan.",
+    "ru": "Я родился в Казани.",
+    "form": "participle",
+    "topic": "дом"
+   },
+   {
+    "en": "She bore the pain bravely.",
+    "ru": "Она мужественно терпела боль.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Their daughter was born in May.",
+    "ru": "Их дочь родилась в мае.",
+    "form": "participle",
+    "topic": "отношения"
+   }
+  ]
+ },
+ {
+  "id": "overtake",
+  "base": "overtake",
+  "past": [
+   "overtook"
+  ],
+  "participle": [
+   "overtaken"
+  ],
+  "ru": "обгонять",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 165,
+  "freqRank": 130,
+  "examples": [
+   {
+    "en": "A lorry overtook us.",
+    "ru": "Нас обогнал грузовик.",
+    "form": "past",
+    "topic": "путешествия",
+    "ukus": [
+     {
+      "uk": "lorry",
+      "us": "truck",
+      "ru": "грузовик"
+     }
+    ]
+   },
+   {
+    "en": "China overtook the USA in sales.",
+    "ru": "Китай обогнал США по продажам.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "Our competitors have overtaken us.",
+    "ru": "Конкуренты нас обогнали.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "undergo",
+  "base": "undergo",
+  "past": [
+   "underwent"
+  ],
+  "participle": [
+   "undergone"
+  ],
+  "ru": "проходить (лечение, проверку)",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 269,
+  "freqRank": 131,
+  "examples": [
+   {
+    "en": "He underwent surgery.",
+    "ru": "Ему сделали операцию.",
+    "form": "past",
+    "topic": "здоровье"
+   },
+   {
+    "en": "The app underwent major changes.",
+    "ru": "Приложение сильно изменилось.",
+    "form": "past",
+    "topic": "техника"
+   },
+   {
+    "en": "The museum has undergone renovation.",
+    "ru": "В музее провели реконструкцию.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "mistake",
+  "base": "mistake",
+  "past": [
+   "mistook"
+  ],
+  "participle": [
+   "mistaken"
+  ],
+  "ru": "принимать за, ошибаться",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 139,
+  "freqRank": 132,
+  "examples": [
+   {
+    "en": "I mistook him for his brother.",
+    "ru": "Я принял его за его брата.",
+    "form": "past",
+    "topic": "отношения"
+   },
+   {
+    "en": "We mistook the hotel for a hospital.",
+    "ru": "Мы приняли отель за больницу.",
+    "form": "past",
+    "topic": "путешествия"
+   },
+   {
+    "en": "You were mistaken about the date.",
+    "ru": "Ты ошибся с датой.",
+    "form": "participle",
+    "topic": "работа"
+   }
+  ]
+ },
+ {
+  "id": "rewrite",
+  "base": "rewrite",
+  "past": [
+   "rewrote"
+  ],
+  "participle": [
+   "rewritten"
+  ],
+  "ru": "переписывать",
+  "group": "ABC",
+  "tier": "core",
+  "sourceNo": 189,
+  "freqRank": 133,
+  "examples": [
+   {
+    "en": "I rewrote the introduction.",
+    "ru": "Я переписал введение.",
+    "form": "past",
+    "topic": "работа"
+   },
+   {
+    "en": "She rewrote her CV in English.",
+    "ru": "Она переписала резюме на английском.",
+    "form": "past",
+    "topic": "учёба"
+   },
+   {
+    "en": "The rules have been rewritten.",
+    "ru": "Правила переписали.",
+    "form": "participle",
+    "topic": "город"
+   }
+  ]
+ },
+ {
+  "id": "awake",
+  "base": "awake",
+  "past": [
+   "awoke"
+  ],
+  "participle": [
+   "awoken",
+   "awaked"
+  ],
+  "ru": "будить; проснуться",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 3,
+  "note": "в источнике V3 только awaked (устар.); основной вариант — awoken"
+ },
+ {
+  "id": "bind",
+  "base": "bind",
+  "past": [
+   "bound"
+  ],
+  "participle": [
+   "bound"
+  ],
+  "ru": "связать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 25
+ },
+ {
+  "id": "bless",
+  "base": "bless",
+  "past": [
+   "blessed"
+  ],
+  "participle": [
+   "blessed",
+   "blest"
+  ],
+  "ru": "благословлять",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 28
+ },
+ {
+  "id": "breed",
+  "base": "breed",
+  "past": [
+   "bred"
+  ],
+  "participle": [
+   "bred"
+  ],
+  "ru": "выращивать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 31
+ },
+ {
+  "id": "cast",
+  "base": "cast",
+  "past": [
+   "cast"
+  ],
+  "participle": [
+   "cast"
+  ],
+  "ru": "бросать, кидать",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 42
+ },
+ {
+  "id": "cling",
+  "base": "cling",
+  "past": [
+   "clung"
+  ],
+  "participle": [
+   "clung"
+  ],
+  "ru": "цеплять(ся)",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 47
+ },
+ {
+  "id": "creep",
+  "base": "creep",
+  "past": [
+   "crept"
+  ],
+  "participle": [
+   "crept"
+  ],
+  "ru": "ползать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 51
+ },
+ {
+  "id": "dare",
+  "base": "dare",
+  "past": [
+   "durst",
+   "dared"
+  ],
+  "participle": [
+   "dared"
+  ],
+  "ru": "сметь",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 54
+ },
+ {
+  "id": "dive",
+  "base": "dive",
+  "past": [
+   "dived"
+  ],
+  "participle": [
+   "dived"
+  ],
+  "ru": "нырять; погружаться",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 57,
+  "us": {
+   "past": [
+    "dove"
+   ]
+  },
+  "note": null,
+  "usNote": "В Британии только dived. В США в прошедшем часто dove, V3 и там dived.",
+  "usExample": {
+   "en": "He dove into the lake.",
+   "ru": "Он нырнул в озеро."
+  }
+ },
+ {
+  "id": "fling",
+  "base": "fling",
+  "past": [
+   "flung"
+  ],
+  "participle": [
+   "flung"
+  ],
+  "ru": "швырять",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 71
+ },
+ {
+  "id": "foresee",
+  "base": "foresee",
+  "past": [
+   "foresaw"
+  ],
+  "participle": [
+   "foreseen"
+  ],
+  "ru": "предвидеть",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 77
+ },
+ {
+  "id": "foretell",
+  "base": "foretell",
+  "past": [
+   "foretold"
+  ],
+  "participle": [
+   "foretold"
+  ],
+  "ru": "предсказывать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 78
+ },
+ {
+  "id": "grind",
+  "base": "grind",
+  "past": [
+   "ground"
+  ],
+  "participle": [
+   "ground"
+  ],
+  "ru": "точить; молоть",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 91
+ },
+ {
+  "id": "input",
+  "base": "input",
+  "past": [
+   "input",
+   "inputted"
+  ],
+  "participle": [
+   "input",
+   "inputted"
+  ],
+  "ru": "вводить (данные)",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 105
+ },
+ {
+  "id": "knit",
+  "base": "knit",
+  "past": [
+   "knit",
+   "knitted"
+  ],
+  "participle": [
+   "knit",
+   "knitted"
+  ],
+  "ru": "вязать",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 111,
+  "us": {
+   "past": [
+    "knit"
+   ],
+   "participle": [
+    "knit"
+   ]
+  },
+  "usNote": "О вязании в Британии говорят knitted, в США часто knit."
+ },
+ {
+  "id": "lean",
+  "base": "lean",
+  "past": [
+   "leant",
+   "leaned"
+  ],
+  "participle": [
+   "leant",
+   "leaned"
+  ],
+  "ru": "опираться",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 116,
+  "note": "добавлен вариант leaned",
+  "us": {
+   "past": [
+    "leaned"
+   ],
+   "participle": [
+    "leaned"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, leant и leaned, в США почти всегда leaned. В британском тексте leant звучит естественнее.",
+  "usExample": {
+   "en": "She leaned on the fence.",
+   "ru": "Она облокотилась на забор."
+  }
+ },
+ {
+  "id": "leap",
+  "base": "leap",
+  "past": [
+   "leapt",
+   "leaped"
+  ],
+  "participle": [
+   "leapt",
+   "leaped"
+  ],
+  "ru": "прыгать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 117,
+  "note": "добавлен вариант leaped",
+  "us": {
+   "past": [
+    "leaped"
+   ],
+   "participle": [
+    "leaped"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, leapt и leaped, в США почти всегда leaped. В британском тексте leapt звучит естественнее.",
+  "usExample": {
+   "en": "The cat leaped onto the table.",
+   "ru": "Кот запрыгнул на стол."
+  }
+ },
+ {
+  "id": "miscast",
+  "base": "miscast",
+  "past": [
+   "miscast"
+  ],
+  "participle": [
+   "miscast"
+  ],
+  "ru": "неправильно распределять роли",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 129
+ },
+ {
+  "id": "mishear",
+  "base": "mishear",
+  "past": [
+   "misheard"
+  ],
+  "participle": [
+   "misheard"
+  ],
+  "ru": "ослышаться",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 132
+ },
+ {
+  "id": "mislay",
+  "base": "mislay",
+  "past": [
+   "mislaid"
+  ],
+  "participle": [
+   "mislaid"
+  ],
+  "ru": "класть не на место",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 134
+ },
+ {
+  "id": "misread",
+  "base": "misread",
+  "past": [
+   "misread"
+  ],
+  "participle": [
+   "misread"
+  ],
+  "ru": "неправильно истолковывать",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 136
+ },
+ {
+  "id": "misspell",
+  "base": "misspell",
+  "past": [
+   "misspelt",
+   "misspelled"
+  ],
+  "participle": [
+   "misspelt",
+   "misspelled"
+  ],
+  "ru": "писать с ошибками",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 137,
+  "note": "в источнике опечатка misspeled → misspelled"
+ },
+ {
+  "id": "misspend",
+  "base": "misspend",
+  "past": [
+   "misspent"
+  ],
+  "participle": [
+   "misspent"
+  ],
+  "ru": "экономить",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 138
+ },
+ {
+  "id": "mow",
+  "base": "mow",
+  "past": [
+   "mowed"
+  ],
+  "participle": [
+   "mown",
+   "mowed"
+  ],
+  "ru": "косить",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 141
+ },
+ {
+  "id": "outbid",
+  "base": "outbid",
+  "past": [
+   "outbid"
+  ],
+  "participle": [
+   "outbid"
+  ],
+  "ru": "перебивать цену",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 142
+ },
+ {
+  "id": "outdo",
+  "base": "outdo",
+  "past": [
+   "outdid"
+  ],
+  "participle": [
+   "outdone"
+  ],
+  "ru": "превосходить",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 143
+ },
+ {
+  "id": "outfight",
+  "base": "outfight",
+  "past": [
+   "outfought"
+  ],
+  "participle": [
+   "outfought"
+  ],
+  "ru": "побеждать (в бою)",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 144
+ },
+ {
+  "id": "outgrow",
+  "base": "outgrow",
+  "past": [
+   "outgrew"
+  ],
+  "participle": [
+   "outgrown"
+  ],
+  "ru": "вырастать из",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 145
+ },
+ {
+  "id": "output",
+  "base": "output",
+  "past": [
+   "output",
+   "outputted"
+  ],
+  "participle": [
+   "output",
+   "outputted"
+  ],
+  "ru": "выходить",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 146
+ },
+ {
+  "id": "outrun",
+  "base": "outrun",
+  "past": [
+   "outran"
+  ],
+  "participle": [
+   "outrun"
+  ],
+  "ru": "перегонять; опережать",
+  "group": "ABA",
+  "tier": "extra",
+  "sourceNo": 147
+ },
+ {
+  "id": "outsell",
+  "base": "outsell",
+  "past": [
+   "outsold"
+  ],
+  "participle": [
+   "outsold"
+  ],
+  "ru": "продавать лучше или дороже",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 148
+ },
+ {
+  "id": "outshine",
+  "base": "outshine",
+  "past": [
+   "outshone"
+  ],
+  "participle": [
+   "outshone"
+  ],
+  "ru": "затмевать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 149
+ },
+ {
+  "id": "overbid",
+  "base": "overbid",
+  "past": [
+   "overbid"
+  ],
+  "participle": [
+   "overbid"
+  ],
+  "ru": "повелевать",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 150
+ },
+ {
+  "id": "overdo",
+  "base": "overdo",
+  "past": [
+   "overdid"
+  ],
+  "participle": [
+   "overdone"
+  ],
+  "ru": "пережари(ва)ть",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 152
+ },
+ {
+  "id": "overdraw",
+  "base": "overdraw",
+  "past": [
+   "overdrew"
+  ],
+  "participle": [
+   "overdrawn"
+  ],
+  "ru": "превышать",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 153
+ },
+ {
+  "id": "overeat",
+  "base": "overeat",
+  "past": [
+   "overate"
+  ],
+  "participle": [
+   "overeaten"
+  ],
+  "ru": "объедаться",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 154
+ },
+ {
+  "id": "overfly",
+  "base": "overfly",
+  "past": [
+   "overflew"
+  ],
+  "participle": [
+   "overflown"
+  ],
+  "ru": "перелетать",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 155
+ },
+ {
+  "id": "overhang",
+  "base": "overhang",
+  "past": [
+   "overhung"
+  ],
+  "participle": [
+   "overhung"
+  ],
+  "ru": "нависать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 156
+ },
+ {
+  "id": "overhear",
+  "base": "overhear",
+  "past": [
+   "overheard"
+  ],
+  "participle": [
+   "overheard"
+  ],
+  "ru": "подслуш(ив)ать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 157
+ },
+ {
+  "id": "overlay",
+  "base": "overlay",
+  "past": [
+   "overlaid"
+  ],
+  "participle": [
+   "overlaid"
+  ],
+  "ru": "покры(ва)ть",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 158
+ },
+ {
+  "id": "overpay",
+  "base": "overpay",
+  "past": [
+   "overpaid"
+  ],
+  "participle": [
+   "overpaid"
+  ],
+  "ru": "переплачивать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 159
+ },
+ {
+  "id": "override",
+  "base": "override",
+  "past": [
+   "overrode"
+  ],
+  "participle": [
+   "overridden"
+  ],
+  "ru": "отвергать; отклонять",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 160
+ },
+ {
+  "id": "overrun",
+  "base": "overrun",
+  "past": [
+   "overran"
+  ],
+  "participle": [
+   "overrun"
+  ],
+  "ru": "переливаться через край",
+  "group": "ABA",
+  "tier": "extra",
+  "sourceNo": 161
+ },
+ {
+  "id": "oversee",
+  "base": "oversee",
+  "past": [
+   "oversaw"
+  ],
+  "participle": [
+   "overseen"
+  ],
+  "ru": "надзирать за",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 162
+ },
+ {
+  "id": "overshoot",
+  "base": "overshoot",
+  "past": [
+   "overshot"
+  ],
+  "participle": [
+   "overshot"
+  ],
+  "ru": "расстрелять",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 163
+ },
+ {
+  "id": "oversleep",
+  "base": "oversleep",
+  "past": [
+   "overslept"
+  ],
+  "participle": [
+   "overslept"
+  ],
+  "ru": "прос(ы)пать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 164
+ },
+ {
+  "id": "overthrow",
+  "base": "overthrow",
+  "past": [
+   "overthrew"
+  ],
+  "participle": [
+   "overthrown"
+  ],
+  "ru": "свергать",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 166
+ },
+ {
+  "id": "partake",
+  "base": "partake",
+  "past": [
+   "partook"
+  ],
+  "participle": [
+   "partaken"
+  ],
+  "ru": "принимать участие",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 167
+ },
+ {
+  "id": "prepay",
+  "base": "prepay",
+  "past": [
+   "prepaid"
+  ],
+  "participle": [
+   "prepaid"
+  ],
+  "ru": "платить вперед",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 170
+ },
+ {
+  "id": "prove",
+  "base": "prove",
+  "past": [
+   "proved"
+  ],
+  "participle": [
+   "proved",
+   "proven"
+  ],
+  "ru": "доказывать; оказаться",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 171,
+  "us": {
+   "participle": [
+    "proven"
+   ]
+  },
+  "usNote": "В Британии V3 обычно proved, proven чаще как прилагательное (a proven method). В США proven — обычная форма V3.",
+  "usExample": {
+   "en": "It has proven very useful.",
+   "ru": "Это оказалось очень полезным."
+  }
+ },
+ {
+  "id": "rebind",
+  "base": "rebind",
+  "past": [
+   "rebound"
+  ],
+  "participle": [
+   "rebound"
+  ],
+  "ru": "перевязывать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 175
+ },
+ {
+  "id": "rebuild",
+  "base": "rebuild",
+  "past": [
+   "rebuilt"
+  ],
+  "participle": [
+   "rebuilt"
+  ],
+  "ru": "перестроить",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 176
+ },
+ {
+  "id": "recast",
+  "base": "recast",
+  "past": [
+   "recast"
+  ],
+  "participle": [
+   "recast"
+  ],
+  "ru": "видоизменять; преобразовывать",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 177
+ },
+ {
+  "id": "redo",
+  "base": "redo",
+  "past": [
+   "redid"
+  ],
+  "participle": [
+   "redone"
+  ],
+  "ru": "повторять сделанное",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 178
+ },
+ {
+  "id": "rehear",
+  "base": "rehear",
+  "past": [
+   "reheard"
+  ],
+  "participle": [
+   "reheard"
+  ],
+  "ru": "слушать вторично",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 179
+ },
+ {
+  "id": "remake",
+  "base": "remake",
+  "past": [
+   "remade"
+  ],
+  "participle": [
+   "remade"
+  ],
+  "ru": "переделывать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 180
+ },
+ {
+  "id": "repay",
+  "base": "repay",
+  "past": [
+   "repaid"
+  ],
+  "participle": [
+   "repaid"
+  ],
+  "ru": "отдавать долг",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 182
+ },
+ {
+  "id": "rerun",
+  "base": "rerun",
+  "past": [
+   "reran"
+  ],
+  "participle": [
+   "rerun"
+  ],
+  "ru": "выполнять повторно",
+  "group": "ABA",
+  "tier": "extra",
+  "sourceNo": 183
+ },
+ {
+  "id": "resell",
+  "base": "resell",
+  "past": [
+   "resold"
+  ],
+  "participle": [
+   "resold"
+  ],
+  "ru": "перепродавать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 184
+ },
+ {
+  "id": "reset",
+  "base": "reset",
+  "past": [
+   "reset"
+  ],
+  "participle": [
+   "reset"
+  ],
+  "ru": "возвращать",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 185
+ },
+ {
+  "id": "resit",
+  "base": "resit",
+  "past": [
+   "resat"
+  ],
+  "participle": [
+   "resat"
+  ],
+  "ru": "пересиживать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 186
+ },
+ {
+  "id": "retake",
+  "base": "retake",
+  "past": [
+   "retook"
+  ],
+  "participle": [
+   "retaken"
+  ],
+  "ru": "забирать",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 187
+ },
+ {
+  "id": "retell",
+  "base": "retell",
+  "past": [
+   "retold"
+  ],
+  "participle": [
+   "retold"
+  ],
+  "ru": "пересказывать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 188
+ },
+ {
+  "id": "saw",
+  "base": "saw",
+  "past": [
+   "sawed"
+  ],
+  "participle": [
+   "sawn",
+   "sawed"
+  ],
+  "ru": "пилить",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 196,
+  "us": {
+   "participle": [
+    "sawed"
+   ]
+  },
+  "usNote": "В Британии V3 — sawn, в США чаще sawed."
+ },
+ {
+  "id": "sew",
+  "base": "sew",
+  "past": [
+   "sewed"
+  ],
+  "participle": [
+   "sewed",
+   "sewn"
+  ],
+  "ru": "шить",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 203
+ },
+ {
+  "id": "shave",
+  "base": "shave",
+  "past": [
+   "shaved"
+  ],
+  "participle": [
+   "shaved",
+   "shaven"
+  ],
+  "ru": "брить(ся)",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 205
+ },
+ {
+  "id": "shed",
+  "base": "shed",
+  "past": [
+   "shed"
+  ],
+  "participle": [
+   "shed"
+  ],
+  "ru": "проливать",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 207
+ },
+ {
+  "id": "shred",
+  "base": "shred",
+  "past": [
+   "shred",
+   "shredded"
+  ],
+  "participle": [
+   "shred",
+   "shredded"
+  ],
+  "ru": "кромсать; расползаться",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 212
+ },
+ {
+  "id": "slit",
+  "base": "slit",
+  "past": [
+   "slit"
+  ],
+  "participle": [
+   "slit"
+  ],
+  "ru": "раздирать(ся); разрезать (вдоль)",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 224
+ },
+ {
+  "id": "sow",
+  "base": "sow",
+  "past": [
+   "sowed"
+  ],
+  "participle": [
+   "sown"
+  ],
+  "ru": "(по)сеять",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 227
+ },
+ {
+  "id": "speed",
+  "base": "speed",
+  "past": [
+   "sped"
+  ],
+  "participle": [
+   "sped"
+  ],
+  "ru": "ускорять; спешить",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 229
+ },
+ {
+  "id": "spin",
+  "base": "spin",
+  "past": [
+   "spun"
+  ],
+  "participle": [
+   "spun"
+  ],
+  "ru": "прясть",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 233
+ },
+ {
+  "id": "spit",
+  "base": "spit",
+  "past": [
+   "spat",
+   "spit"
+  ],
+  "participle": [
+   "spat",
+   "spit"
+  ],
+  "ru": "плевать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 234,
+  "us": {
+   "past": [
+    "spit"
+   ],
+   "participle": [
+    "spit"
+   ]
+  },
+  "usNote": "В Британии spat — spat. В США также spit — spit."
+ },
+ {
+  "id": "spring",
+  "base": "spring",
+  "past": [
+   "sprang"
+  ],
+  "participle": [
+   "sprung"
+  ],
+  "ru": "вскочить; возникнуть",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 239
+ },
+ {
+  "id": "stink",
+  "base": "stink",
+  "past": [
+   "stank",
+   "stunk"
+  ],
+  "participle": [
+   "stunk"
+  ],
+  "ru": "вонять",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 245
+ },
+ {
+  "id": "string",
+  "base": "string",
+  "past": [
+   "strung"
+  ],
+  "participle": [
+   "strung"
+  ],
+  "ru": "нанизать; натянуть",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 249
+ },
+ {
+  "id": "strive",
+  "base": "strive",
+  "past": [
+   "strove"
+  ],
+  "participle": [
+   "striven"
+  ],
+  "ru": "стараться",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 250
+ },
+ {
+  "id": "sublet",
+  "base": "sublet",
+  "past": [
+   "sublet"
+  ],
+  "participle": [
+   "sublet"
+  ],
+  "ru": "передавать в субаренду",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 251
+ },
+ {
+  "id": "swell",
+  "base": "swell",
+  "past": [
+   "swelled"
+  ],
+  "participle": [
+   "swollen",
+   "swelled"
+  ],
+  "ru": "вздуться",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 254
+ },
+ {
+  "id": "thrive",
+  "base": "thrive",
+  "past": [
+   "throve",
+   "thrived"
+  ],
+  "participle": [
+   "thriven",
+   "thrived"
+  ],
+  "ru": "процветать",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 262,
+  "note": "в источнике опечатка trived → thrived"
+ },
+ {
+  "id": "thrust",
+  "base": "thrust",
+  "past": [
+   "thrust"
+  ],
+  "participle": [
+   "thrust"
+  ],
+  "ru": "толкнуть; сунуть",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 264
+ },
+ {
+  "id": "tread",
+  "base": "tread",
+  "past": [
+   "trod"
+  ],
+  "participle": [
+   "trod",
+   "trodden"
+  ],
+  "ru": "ступать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 265
+ },
+ {
+  "id": "unbend",
+  "base": "unbend",
+  "past": [
+   "unbent"
+  ],
+  "participle": [
+   "unbent"
+  ],
+  "ru": "разогнуть(ся)",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 266
+ },
+ {
+  "id": "underbid",
+  "base": "underbid",
+  "past": [
+   "underbid"
+  ],
+  "participle": [
+   "underbid"
+  ],
+  "ru": "снижать цену",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 267
+ },
+ {
+  "id": "undercut",
+  "base": "undercut",
+  "past": [
+   "undercut"
+  ],
+  "participle": [
+   "undercut"
+  ],
+  "ru": "сбивать цены",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 268
+ },
+ {
+  "id": "underpay",
+  "base": "underpay",
+  "past": [
+   "underpaid"
+  ],
+  "participle": [
+   "underpaid"
+  ],
+  "ru": "оплачивать слишком низко",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 271
+ },
+ {
+  "id": "undersell",
+  "base": "undersell",
+  "past": [
+   "undersold"
+  ],
+  "participle": [
+   "undersold"
+  ],
+  "ru": "продавать дешевле",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 272
+ },
+ {
+  "id": "undertake",
+  "base": "undertake",
+  "past": [
+   "undertook"
+  ],
+  "participle": [
+   "undertaken"
+  ],
+  "ru": "предпринять",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 274
+ },
+ {
+  "id": "underwrite",
+  "base": "underwrite",
+  "past": [
+   "underwrote"
+  ],
+  "participle": [
+   "underwritten"
+  ],
+  "ru": "подписыва(ть)ся",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 275
+ },
+ {
+  "id": "undo",
+  "base": "undo",
+  "past": [
+   "undid"
+  ],
+  "participle": [
+   "undone"
+  ],
+  "ru": "уничтожать сделанное",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 276
+ },
+ {
+  "id": "unfreeze",
+  "base": "unfreeze",
+  "past": [
+   "unfroze"
+  ],
+  "participle": [
+   "unfrozen"
+  ],
+  "ru": "размораживать",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 277
+ },
+ {
+  "id": "unwind",
+  "base": "unwind",
+  "past": [
+   "unwound"
+  ],
+  "participle": [
+   "unwound"
+  ],
+  "ru": "развертывать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 279
+ },
+ {
+  "id": "uphold",
+  "base": "uphold",
+  "past": [
+   "upheld"
+  ],
+  "participle": [
+   "upheld"
+  ],
+  "ru": "поддерживать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 280
+ },
+ {
+  "id": "weave",
+  "base": "weave",
+  "past": [
+   "wove",
+   "weaved"
+  ],
+  "participle": [
+   "woven",
+   "weaved"
+  ],
+  "ru": "ткать",
+  "group": "ABC",
+  "tier": "extra",
+  "sourceNo": 285
+ },
+ {
+  "id": "wet",
+  "base": "wet",
+  "past": [
+   "wet",
+   "wetted"
+  ],
+  "participle": [
+   "wet",
+   "wetted"
+  ],
+  "ru": "мочить; увлажнять",
+  "group": "AAA",
+  "tier": "extra",
+  "sourceNo": 288,
+  "us": {
+   "past": [
+    "wet"
+   ],
+   "participle": [
+    "wet"
+   ]
+  },
+  "usNote": "В Британии чаще wetted, в США — wet."
+ },
+ {
+  "id": "wind",
+  "base": "wind",
+  "past": [
+   "wound"
+  ],
+  "participle": [
+   "wound"
+  ],
+  "ru": "заводить (механизм)",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 290
+ },
+ {
+  "id": "withhold",
+  "base": "withhold",
+  "past": [
+   "withheld"
+  ],
+  "participle": [
+   "withheld"
+  ],
+  "ru": "удерживать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 292
+ },
+ {
+  "id": "withstand",
+  "base": "withstand",
+  "past": [
+   "withstood"
+  ],
+  "participle": [
+   "withstood"
+  ],
+  "ru": "противиться",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 293
+ },
+ {
+  "id": "wring",
+  "base": "wring",
+  "past": [
+   "wrung"
+  ],
+  "participle": [
+   "wrung"
+  ],
+  "ru": "скрутить; сжать",
+  "group": "ABB",
+  "tier": "extra",
+  "sourceNo": 295
+ },
+ {
+  "id": "abide",
+  "base": "abide",
+  "past": [
+   "abode",
+   "abided"
+  ],
+  "participle": [
+   "abode",
+   "abided"
+  ],
+  "ru": "обитать, пребывать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 1
+ },
+ {
+  "id": "backbite",
+  "base": "backbite",
+  "past": [
+   "backbit"
+  ],
+  "participle": [
+   "backbitten"
+  ],
+  "ru": "клеветать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 4,
+  "note": "в источнике V2 backbitten — опечатка, верно backbit"
+ },
+ {
+  "id": "backslide",
+  "base": "backslide",
+  "past": [
+   "backslid"
+  ],
+  "participle": [
+   "backslid"
+  ],
+  "ru": "отпадать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 5
+ },
+ {
+  "id": "befall",
+  "base": "befall",
+  "past": [
+   "befell"
+  ],
+  "participle": [
+   "befallen"
+  ],
+  "ru": "случиться",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 10
+ },
+ {
+  "id": "beget",
+  "base": "beget",
+  "past": [
+   "begot",
+   "begat"
+  ],
+  "participle": [
+   "begotten"
+  ],
+  "ru": "порождать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 11
+ },
+ {
+  "id": "begird",
+  "base": "begird",
+  "past": [
+   "begirt"
+  ],
+  "participle": [
+   "begirt"
+  ],
+  "ru": "опоясывать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 13
+ },
+ {
+  "id": "behold",
+  "base": "behold",
+  "past": [
+   "beheld"
+  ],
+  "participle": [
+   "beheld"
+  ],
+  "ru": "видеть, замечать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 14
+ },
+ {
+  "id": "bereave",
+  "base": "bereave",
+  "past": [
+   "bereft",
+   "bereaved"
+  ],
+  "participle": [
+   "bereft",
+   "bereaved"
+  ],
+  "ru": "лишать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 16
+ },
+ {
+  "id": "beseech",
+  "base": "beseech",
+  "past": [
+   "besought",
+   "beseeched"
+  ],
+  "participle": [
+   "besought",
+   "beseeched"
+  ],
+  "ru": "умолять; упрашивать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 17
+ },
+ {
+  "id": "beset",
+  "base": "beset",
+  "past": [
+   "beset"
+  ],
+  "participle": [
+   "beset"
+  ],
+  "ru": "осаждать",
+  "group": "AAA",
+  "tier": "rare",
+  "sourceNo": 18
+ },
+ {
+  "id": "bespeak",
+  "base": "bespeak",
+  "past": [
+   "bespoke"
+  ],
+  "participle": [
+   "bespoke",
+   "bespoken"
+  ],
+  "ru": "заказывать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 19
+ },
+ {
+  "id": "bespit",
+  "base": "bespit",
+  "past": [
+   "bespat"
+  ],
+  "participle": [
+   "bespat"
+  ],
+  "ru": "заплевывать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 20
+ },
+ {
+  "id": "bestride",
+  "base": "bestride",
+  "past": [
+   "bestrode"
+  ],
+  "participle": [
+   "bestridden"
+  ],
+  "ru": "садиться; сидеть верхом",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 21
+ },
+ {
+  "id": "betake",
+  "base": "betake",
+  "past": [
+   "betook"
+  ],
+  "participle": [
+   "betaken"
+  ],
+  "ru": "приниматься; отправляться",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 23
+ },
+ {
+  "id": "bid",
+  "base": "bid",
+  "past": [
+   "bade",
+   "bid"
+  ],
+  "participle": [
+   "bidden",
+   "bid"
+  ],
+  "ru": "велеть; просить",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 24,
+  "note": "в источнике опечатка bad → bade"
+ },
+ {
+  "id": "browbeat",
+  "base": "browbeat",
+  "past": [
+   "browbeat"
+  ],
+  "participle": [
+   "browbeaten"
+  ],
+  "ru": "запугивать",
+  "group": "AAB",
+  "tier": "rare",
+  "sourceNo": 34
+ },
+ {
+  "id": "bust",
+  "base": "bust",
+  "past": [
+   "bust",
+   "busted"
+  ],
+  "participle": [
+   "bust",
+   "busted"
+  ],
+  "ru": "разжаловать",
+  "group": "AAA",
+  "tier": "rare",
+  "sourceNo": 38
+ },
+ {
+  "id": "chide",
+  "base": "chide",
+  "past": [
+   "chid",
+   "chided"
+  ],
+  "participle": [
+   "chid",
+   "chided",
+   "chidden"
+  ],
+  "ru": "бранить",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 44
+ },
+ {
+  "id": "cleave",
+  "base": "cleave",
+  "past": [
+   "clove",
+   "cleft",
+   "cleaved"
+  ],
+  "participle": [
+   "cloven",
+   "cleft",
+   "cleaved"
+  ],
+  "ru": "рассечь",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 46
+ },
+ {
+  "id": "countersink",
+  "base": "countersink",
+  "past": [
+   "countersank"
+  ],
+  "participle": [
+   "countersunk"
+  ],
+  "ru": "зенковать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 50
+ },
+ {
+  "id": "crow",
+  "base": "crow",
+  "past": [
+   "crowed",
+   "crew"
+  ],
+  "participle": [
+   "crowed"
+  ],
+  "ru": "петь (о петухе)",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 52
+ },
+ {
+  "id": "dwell",
+  "base": "dwell",
+  "past": [
+   "dwelt"
+  ],
+  "participle": [
+   "dwelt",
+   "dwelled"
+  ],
+  "ru": "обитать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 63,
+  "us": {
+   "past": [
+    "dwelled"
+   ],
+   "participle": [
+    "dwelled"
+   ]
+  },
+  "usNote": "В Британии встречаются обе формы, dwelt и dwelled, в США почти всегда dwelled. В британском тексте dwelt звучит естественнее.",
+  "usExample": {
+   "en": "He dwelled on the past.",
+   "ru": "Он зацикливался на прошлом."
+  }
+ },
+ {
+  "id": "floodlight",
+  "base": "floodlight",
+  "past": [
+   "floodlighted",
+   "floodlit"
+  ],
+  "participle": [
+   "floodlighted",
+   "floodlit"
+  ],
+  "ru": "освещать прожектором",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 72
+ },
+ {
+  "id": "forbear",
+  "base": "forbear",
+  "past": [
+   "forbore"
+  ],
+  "participle": [
+   "forborne"
+  ],
+  "ru": "воздерживаться",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 74
+ },
+ {
+  "id": "forsake",
+  "base": "forsake",
+  "past": [
+   "forsook"
+  ],
+  "participle": [
+   "forsaken"
+  ],
+  "ru": "покидать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 81
+ },
+ {
+  "id": "forswear",
+  "base": "forswear",
+  "past": [
+   "forswore"
+  ],
+  "participle": [
+   "forsworn"
+  ],
+  "ru": "отрекаться",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 82
+ },
+ {
+  "id": "gainsay",
+  "base": "gainsay",
+  "past": [
+   "gainsaid"
+  ],
+  "participle": [
+   "gainsaid"
+  ],
+  "ru": "отрицать; противоречить",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 84
+ },
+ {
+  "id": "gild",
+  "base": "gild",
+  "past": [
+   "gilt"
+  ],
+  "participle": [
+   "gilt"
+  ],
+  "ru": "позолотить",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 86
+ },
+ {
+  "id": "gird",
+  "base": "gird",
+  "past": [
+   "girded",
+   "girt"
+  ],
+  "participle": [
+   "girded",
+   "girt"
+  ],
+  "ru": "опоясывать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 87
+ },
+ {
+  "id": "grave",
+  "base": "grave",
+  "past": [
+   "graved"
+  ],
+  "participle": [
+   "graved",
+   "graven"
+  ],
+  "ru": "гравировать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 90
+ },
+ {
+  "id": "hamstring",
+  "base": "hamstring",
+  "past": [
+   "hamstringed",
+   "hamstrung"
+  ],
+  "participle": [
+   "hamstringed",
+   "hamstrung"
+  ],
+  "ru": "подрезать поджилки",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 93
+ },
+ {
+  "id": "heave",
+  "base": "heave",
+  "past": [
+   "heaved",
+   "hove"
+  ],
+  "participle": [
+   "heaved",
+   "hove"
+  ],
+  "ru": "подымать(ся)",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 97
+ },
+ {
+  "id": "hew",
+  "base": "hew",
+  "past": [
+   "hewed"
+  ],
+  "participle": [
+   "hewed",
+   "hewn"
+  ],
+  "ru": "рубить, тесать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 98
+ },
+ {
+  "id": "inlay",
+  "base": "inlay",
+  "past": [
+   "inlaid"
+  ],
+  "participle": [
+   "inlaid"
+  ],
+  "ru": "вкладывать, инкрустировать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 104
+ },
+ {
+  "id": "inset",
+  "base": "inset",
+  "past": [
+   "inset"
+  ],
+  "participle": [
+   "inset"
+  ],
+  "ru": "вставлять; вкладывать",
+  "group": "AAA",
+  "tier": "rare",
+  "sourceNo": 106
+ },
+ {
+  "id": "interweave",
+  "base": "interweave",
+  "past": [
+   "interwove"
+  ],
+  "participle": [
+   "interwoven"
+  ],
+  "ru": "воткать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 107
+ },
+ {
+  "id": "ken",
+  "base": "ken",
+  "past": [
+   "kenned",
+   "kent"
+  ],
+  "participle": [
+   "kenned"
+  ],
+  "ru": "знать; узнавать по виду",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 109
+ },
+ {
+  "id": "lade",
+  "base": "lade",
+  "past": [
+   "laded"
+  ],
+  "participle": [
+   "laded",
+   "laden"
+  ],
+  "ru": "грузить",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 113
+ },
+ {
+  "id": "misdeal",
+  "base": "misdeal",
+  "past": [
+   "misdealt"
+  ],
+  "participle": [
+   "misdealt"
+  ],
+  "ru": "поступать неправильно",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 130
+ },
+ {
+  "id": "misgive",
+  "base": "misgive",
+  "past": [
+   "misgave"
+  ],
+  "participle": [
+   "misgiven"
+  ],
+  "ru": "внушать опасения",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 131
+ },
+ {
+  "id": "mishit",
+  "base": "mishit",
+  "past": [
+   "mishit"
+  ],
+  "participle": [
+   "mishit"
+  ],
+  "ru": "промахнуться",
+  "group": "AAA",
+  "tier": "rare",
+  "sourceNo": 133
+ },
+ {
+  "id": "plead",
+  "base": "plead",
+  "past": [
+   "pleaded",
+   "pled"
+  ],
+  "participle": [
+   "pleaded",
+   "pled"
+  ],
+  "ru": "обращаться к суду",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 169,
+  "us": {
+   "past": [
+    "pled"
+   ],
+   "participle": [
+    "pled"
+   ]
+  },
+  "usNote": "pleaded — британская и общая форма. pled встречается в американской речи, особенно в суде.",
+  "usExample": {
+   "en": "He pled guilty.",
+   "ru": "Он признал вину."
+  }
+ },
+ {
+  "id": "rend",
+  "base": "rend",
+  "past": [
+   "rent"
+  ],
+  "participle": [
+   "rent"
+  ],
+  "ru": "раздирать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 181
+ },
+ {
+  "id": "rid",
+  "base": "rid",
+  "past": [
+   "rid",
+   "ridded"
+  ],
+  "participle": [
+   "rid",
+   "ridded"
+  ],
+  "ru": "избавлять",
+  "group": "AAA",
+  "tier": "rare",
+  "sourceNo": 190
+ },
+ {
+  "id": "rive",
+  "base": "rive",
+  "past": [
+   "rived"
+  ],
+  "participle": [
+   "riven"
+  ],
+  "ru": "расщеплять",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 194
+ },
+ {
+  "id": "shear",
+  "base": "shear",
+  "past": [
+   "sheared"
+  ],
+  "participle": [
+   "shorn",
+   "sheared"
+  ],
+  "ru": "стричь",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 206
+ },
+ {
+  "id": "shoe",
+  "base": "shoe",
+  "past": [
+   "shod"
+  ],
+  "participle": [
+   "shod"
+  ],
+  "ru": "обувать; подковывать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 209
+ },
+ {
+  "id": "shrive",
+  "base": "shrive",
+  "past": [
+   "shrove",
+   "shrived"
+  ],
+  "participle": [
+   "shriven",
+   "shrived"
+  ],
+  "ru": "исповедовать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 214
+ },
+ {
+  "id": "slay",
+  "base": "slay",
+  "past": [
+   "slew"
+  ],
+  "participle": [
+   "slain"
+  ],
+  "ru": "убивать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 219
+ },
+ {
+  "id": "sling",
+  "base": "sling",
+  "past": [
+   "slung"
+  ],
+  "participle": [
+   "slung"
+  ],
+  "ru": "швырять; подвешивать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 222
+ },
+ {
+  "id": "slink",
+  "base": "slink",
+  "past": [
+   "slunk"
+  ],
+  "participle": [
+   "slunk"
+  ],
+  "ru": "идти крадучись",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 223
+ },
+ {
+  "id": "smite",
+  "base": "smite",
+  "past": [
+   "smote"
+  ],
+  "participle": [
+   "smitten"
+  ],
+  "ru": "ударять; разбивать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 226
+ },
+ {
+  "id": "spotlight",
+  "base": "spotlight",
+  "past": [
+   "spotlit",
+   "spotlighted"
+  ],
+  "participle": [
+   "spotlit",
+   "spotlighted"
+  ],
+  "ru": "осветить",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 237
+ },
+ {
+  "id": "stave",
+  "base": "stave",
+  "past": [
+   "staved",
+   "stove"
+  ],
+  "participle": [
+   "staved",
+   "stove"
+  ],
+  "ru": "проламывать; разби(ва)ть",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 241
+ },
+ {
+  "id": "strew",
+  "base": "strew",
+  "past": [
+   "strewed"
+  ],
+  "participle": [
+   "strewn",
+   "strewed"
+  ],
+  "ru": "усеять; устлать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 246
+ },
+ {
+  "id": "stride",
+  "base": "stride",
+  "past": [
+   "strode"
+  ],
+  "participle": [
+   "stridden"
+  ],
+  "ru": "шагать",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 247
+ },
+ {
+  "id": "underlie",
+  "base": "underlie",
+  "past": [
+   "underlay"
+  ],
+  "participle": [
+   "underlain"
+  ],
+  "ru": "лежать в основе",
+  "group": "ABC",
+  "tier": "rare",
+  "sourceNo": 270
+ },
+ {
+  "id": "unsay",
+  "base": "unsay",
+  "past": [
+   "unsaid"
+  ],
+  "participle": [
+   "unsaid"
+  ],
+  "ru": "брать назад свои слова",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 278
+ },
+ {
+  "id": "waylay",
+  "base": "waylay",
+  "past": [
+   "waylaid"
+  ],
+  "participle": [
+   "waylaid"
+  ],
+  "ru": "подстерегать",
+  "group": "ABB",
+  "tier": "rare",
+  "sourceNo": 283
+ },
+ {
+  "id": "wed",
+  "base": "wed",
+  "past": [
+   "wed",
+   "wedded"
+  ],
+  "participle": [
+   "wed",
+   "wedded"
+  ],
+  "ru": "выдавать замуж",
+  "group": "AAA",
+  "tier": "rare",
+  "sourceNo": 286
+ },
+ {
+  "id": "fit",
+  "base": "fit",
+  "past": [
+   "fitted"
+  ],
+  "participle": [
+   "fitted"
+  ],
+  "ru": "подходить по размеру, устанавливать",
+  "group": "ABB",
+  "tier": "core",
+  "sourceNo": null,
+  "freqRank": 134,
+  "note": "в британском английском правильный глагол: fitted",
+  "examples": [
+   {
+    "en": "The new jacket fitted perfectly.",
+    "ru": "Новый пиджак сел идеально.",
+    "form": "past",
+    "topic": "покупки"
+   },
+   {
+    "en": "They fitted a new kitchen last month.",
+    "ru": "В прошлом месяце им поставили новую кухню.",
+    "form": "past",
+    "topic": "дом"
+   },
+   {
+    "en": "Have you fitted the new lock yet?",
+    "ru": "Ты уже поставил новый замок?",
+    "form": "participle",
+    "topic": "дом"
+   }
+  ],
+  "us": {
+   "past": [
+    "fit"
+   ],
+   "participle": [
+    "fit"
+   ]
+  },
+  "usNote": "В Британии fit — правильный глагол: fit — fitted — fitted. В США он неправильный: fit — fit — fit (о размере одежды).",
+  "usExample": {
+   "en": "The jeans fit me last year.",
+   "ru": "В прошлом году джинсы мне подходили."
+  }
+ }
+]
